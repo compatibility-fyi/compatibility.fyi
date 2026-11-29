@@ -28,7 +28,7 @@
     "semver": "^7.8.5"
   },
   "overrides": {
-    "sharp": "0.35.5"
+    "sharp": "0.35.6"
   },
   "devDependencies": {
     "@cloudflare/vite-plugin": "^1.43.2",
