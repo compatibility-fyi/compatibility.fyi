@@ -1,27 +1,39 @@
+x-mysql-four-part-versioning-source: &mysql_four_part_versioning
+  title: MySQL four-part versioning and compatibility policy
+  url: https://dev.mysql.com/doc/refman/8.4/en/mysql-releases.html
+  accessedAt: 2026-12-01
+x-mysql-8-4-13-1-source: &mysql_8_4_13_1
+  title: MySQL 8.4.13.1 security update
+  url: https://dev.mysql.com/doc/relnotes/mysql/8.4/en/news-8-4-13-1.html
+  accessedAt: 2026-12-01
+x-mysql-9-7-4-1-source: &mysql_9_7_4_1
+  title: MySQL 9.7.4.1 security update
+  url: https://dev.mysql.com/doc/relnotes/mysql/9.7/en/news-9-7-4-1.html
+  accessedAt: 2026-12-01
 x-confluence-110-supported-platforms-source: &confluence_110_supported_platforms_source
   title: Confluence Data Center 11.0 Supported Platforms
   url: https://confluence.atlassian.com/doc/supported-platforms-207488198.html
-  accessedAt: '2026-11-23'
+  accessedAt: '2026-12-01'
 
 x-confluence-102-supported-platforms-source: &confluence_102_supported_platforms_source
   title: Confluence Data Center 10.2 Supported Platforms
   url: https://confluence.atlassian.com/conf102/supported-platforms-1875249703.html
-  accessedAt: '2026-11-23'
+  accessedAt: '2026-12-01'
 
 x-confluence-101-supported-platforms-source: &confluence_101_supported_platforms_source
   title: Confluence Data Center 10.1 Supported Platforms
   url: https://confluence.atlassian.com/conf101/supported-platforms-1652926442.html
-  accessedAt: '2026-11-23'
+  accessedAt: '2026-12-01'
 
 x-confluence-100-supported-platforms-source: &confluence_100_supported_platforms_source
   title: Confluence Data Center 10.0 Supported Platforms
   url: https://confluence.atlassian.com/conf100/supported-platforms-1627458426.html
-  accessedAt: '2026-11-23'
+  accessedAt: '2026-12-01'
 
 x-confluence-95-supported-platforms-source: &confluence_95_supported_platforms_source
   title: Confluence Data Center 9.5 Supported Platforms
   url: https://confluence.atlassian.com/conf95/supported-platforms-1573751925.html
-  accessedAt: '2026-11-23'
+  accessedAt: '2026-12-01'
 
 projects:
   confluence-data-center:
@@ -45,7 +57,7 @@ projects:
               - Confluence Data Center 11.0 supports Java 25 for Oracle JRE/JDK and Temurin; Java 21 support was removed.
             sources:
               - *confluence_110_supported_platforms_source
-            lastVerified: '2026-11-23'
+            lastVerified: '2026-12-01'
           postgresql:
             ranges:
               - '>=17 <18'
@@ -55,7 +67,7 @@ projects:
               - Confluence Data Center 11.0 supports PostgreSQL 17; PostgreSQL 16 support was removed.
             sources:
               - *confluence_110_supported_platforms_source
-            lastVerified: '2026-11-23'
+            lastVerified: '2026-12-01'
           amazon-aurora-postgresql:
             ranges:
               - '>=17 <18'
@@ -66,7 +78,7 @@ projects:
               - Only a PostgreSQL-compatible cluster with one writer replicating to zero or more readers is supported.
             sources:
               - *confluence_110_supported_platforms_source
-            lastVerified: '2026-11-23'
+            lastVerified: '2026-12-01'
           azure-postgresql:
             ranges:
               - '>=17 <18'
@@ -76,19 +88,25 @@ projects:
               - Confluence Data Center 11.0 supports Azure PostgreSQL Flexible Server 17 with one primary node only.
             sources:
               - *confluence_110_supported_platforms_source
-            lastVerified: '2026-11-23'
+            lastVerified: '2026-12-01'
           mysql:
             ranges:
               - '>=8.4 <8.5'
               - '>=9.7 <9.8'
+              - 8.4.13.1
+              - 9.7.4.1
             relationship: database
             confidence: high
             notes:
               - Confluence Data Center 11.0 supports MySQL 9.7 and deprecated MySQL 8.4.
               - Confluence does not support MySQL variants such as MariaDB or Percona Server.
+              - Oracle defines four-part MySQL versions as updates within the same patch line without compatibility changes; the verified security updates are listed explicitly for version matching.
             sources:
               - *confluence_110_supported_platforms_source
-            lastVerified: '2026-11-23'
+              - *mysql_four_part_versioning
+              - *mysql_8_4_13_1
+              - *mysql_9_7_4_1
+            lastVerified: '2026-12-01'
           oracle:
             ranges:
               - '>=26 <27'
@@ -99,7 +117,7 @@ projects:
               - Confluence Data Center 11.0 supports Oracle AI Database 26ai; Oracle 19c support was removed.
             sources:
               - *confluence_110_supported_platforms_source
-            lastVerified: '2026-11-23'
+            lastVerified: '2026-12-01'
           microsoft-sql-server:
             ranges:
               - '>=2022 <2023'
@@ -111,7 +129,7 @@ projects:
               - Azure SQL is also supported but is not modeled because the matrix does not specify a product version.
             sources:
               - *confluence_110_supported_platforms_source
-            lastVerified: '2026-11-23'
+            lastVerified: '2026-12-01'
       '10.2':
         dependencies:
           java:
@@ -123,7 +141,7 @@ projects:
               - Confluence Data Center 10.2 supported platforms list Java 21 for Oracle JRE/JDK and Temurin.
             sources:
               - *confluence_102_supported_platforms_source
-            lastVerified: '2026-11-23'
+            lastVerified: '2026-12-01'
           postgresql:
             ranges:
               - '>=16 <18'
@@ -133,7 +151,7 @@ projects:
               - Confluence Data Center 10.2 supported platforms list PostgreSQL 16 as deprecated and PostgreSQL 17 as supported.
             sources:
               - *confluence_102_supported_platforms_source
-            lastVerified: '2026-11-23'
+            lastVerified: '2026-12-01'
           amazon-aurora-postgresql:
             ranges:
               - '>=16 <18'
@@ -144,7 +162,7 @@ projects:
               - Atlassian notes that Amazon Aurora is only supported with Confluence Data Center.
             sources:
               - *confluence_102_supported_platforms_source
-            lastVerified: '2026-11-23'
+            lastVerified: '2026-12-01'
           azure-postgresql:
             ranges:
               - '>=16 <18'
@@ -155,18 +173,22 @@ projects:
               - Atlassian documents Azure PostgreSQL Flexible Server support for one primary node only.
             sources:
               - *confluence_102_supported_platforms_source
-            lastVerified: '2026-11-23'
+            lastVerified: '2026-12-01'
           mysql:
             ranges:
               - '>=8.4 <8.5'
+              - 8.4.13.1
             relationship: database
             confidence: high
             notes:
               - Confluence Data Center 10.2 supported platforms list MySQL 8.4 as deprecated; it remains supported in the 10.2 line.
               - Atlassian notes that Confluence will not work on MySQL variants such as MariaDB or Percona Server.
+              - Oracle defines four-part MySQL versions as updates within the same patch line without compatibility changes; the verified security updates are listed explicitly for version matching.
             sources:
               - *confluence_102_supported_platforms_source
-            lastVerified: '2026-11-23'
+              - *mysql_four_part_versioning
+              - *mysql_8_4_13_1
+            lastVerified: '2026-12-01'
           oracle:
             ranges:
               - '>=19 <20'
@@ -179,7 +201,7 @@ projects:
               - Confluence Data Center 10.2 supported platforms list Oracle 19c as deprecated and Oracle AI Database 26ai as supported.
             sources:
               - *confluence_102_supported_platforms_source
-            lastVerified: '2026-11-23'
+            lastVerified: '2026-12-01'
           microsoft-sql-server:
             ranges:
               - '>=2019 <2020'
@@ -191,7 +213,7 @@ projects:
               - Azure SQL is also listed as supported but is not modeled here because it does not have a product version in the Atlassian matrix.
             sources:
               - *confluence_102_supported_platforms_source
-            lastVerified: '2026-11-23'
+            lastVerified: '2026-12-01'
       '10.1':
         dependencies:
           java:
@@ -203,7 +225,7 @@ projects:
               - Confluence Data Center 10.1 supported platforms list Java 21 for Oracle JRE/JDK and Temurin.
             sources:
               - *confluence_101_supported_platforms_source
-            lastVerified: '2026-11-23'
+            lastVerified: '2026-12-01'
           postgresql:
             ranges:
               - '>=16 <18'
@@ -213,7 +235,7 @@ projects:
               - Confluence Data Center 10.1 supported platforms list PostgreSQL 16 and 17.
             sources:
               - *confluence_101_supported_platforms_source
-            lastVerified: '2026-11-23'
+            lastVerified: '2026-12-01'
           amazon-aurora-postgresql:
             ranges:
               - '>=16 <18'
@@ -224,7 +246,7 @@ projects:
               - Atlassian notes that Amazon Aurora is only supported with Confluence Data Center.
             sources:
               - *confluence_101_supported_platforms_source
-            lastVerified: '2026-11-23'
+            lastVerified: '2026-12-01'
           azure-postgresql:
             ranges:
               - '>=16 <18'
@@ -235,18 +257,22 @@ projects:
               - Atlassian documents Azure PostgreSQL Flexible Server support for one primary node only.
             sources:
               - *confluence_101_supported_platforms_source
-            lastVerified: '2026-11-23'
+            lastVerified: '2026-12-01'
           mysql:
             ranges:
               - '>=8.4 <8.5'
+              - 8.4.13.1
             relationship: database
             confidence: high
             notes:
               - Confluence Data Center 10.1 supported platforms list MySQL 8.4.
               - Atlassian notes that Confluence will not work on MySQL variants such as MariaDB or Percona Server.
+              - Oracle defines four-part MySQL versions as updates within the same patch line without compatibility changes; the verified security updates are listed explicitly for version matching.
             sources:
               - *confluence_101_supported_platforms_source
-            lastVerified: '2026-11-23'
+              - *mysql_four_part_versioning
+              - *mysql_8_4_13_1
+            lastVerified: '2026-12-01'
           oracle:
             ranges:
               - '>=19 <20'
@@ -257,7 +283,7 @@ projects:
               - Confluence Data Center 10.1 supported platforms list Oracle 19c.
             sources:
               - *confluence_101_supported_platforms_source
-            lastVerified: '2026-11-23'
+            lastVerified: '2026-12-01'
           microsoft-sql-server:
             ranges:
               - '>=2019 <2020'
@@ -269,7 +295,7 @@ projects:
               - Azure SQL is also listed as supported but is not modeled here because it does not have a product version in the Atlassian matrix.
             sources:
               - *confluence_101_supported_platforms_source
-            lastVerified: '2026-11-23'
+            lastVerified: '2026-12-01'
       '10.0':
         dependencies:
           java:
@@ -281,7 +307,7 @@ projects:
               - Confluence Data Center 10.0 supported platforms list Java 21 for Oracle JRE/JDK and Temurin.
             sources:
               - *confluence_100_supported_platforms_source
-            lastVerified: '2026-11-23'
+            lastVerified: '2026-12-01'
           postgresql:
             ranges:
               - '>=16 <18'
@@ -291,7 +317,7 @@ projects:
               - Confluence Data Center 10.0 supported platforms list PostgreSQL 16 and 17.
             sources:
               - *confluence_100_supported_platforms_source
-            lastVerified: '2026-11-23'
+            lastVerified: '2026-12-01'
           amazon-aurora-postgresql:
             ranges:
               - '>=16 <18'
@@ -302,7 +328,7 @@ projects:
               - Atlassian notes that Amazon Aurora is only supported with Confluence Data Center.
             sources:
               - *confluence_100_supported_platforms_source
-            lastVerified: '2026-11-23'
+            lastVerified: '2026-12-01'
           azure-postgresql:
             ranges:
               - '>=16 <18'
@@ -313,18 +339,22 @@ projects:
               - Atlassian documents Azure PostgreSQL Flexible Server support for one primary node only.
             sources:
               - *confluence_100_supported_platforms_source
-            lastVerified: '2026-11-23'
+            lastVerified: '2026-12-01'
           mysql:
             ranges:
               - '>=8.4 <8.5'
+              - 8.4.13.1
             relationship: database
             confidence: high
             notes:
               - Confluence Data Center 10.0 supported platforms list MySQL 8.4.
               - Atlassian notes that Confluence will not work on MySQL variants such as MariaDB or Percona Server.
+              - Oracle defines four-part MySQL versions as updates within the same patch line without compatibility changes; the verified security updates are listed explicitly for version matching.
             sources:
               - *confluence_100_supported_platforms_source
-            lastVerified: '2026-11-23'
+              - *mysql_four_part_versioning
+              - *mysql_8_4_13_1
+            lastVerified: '2026-12-01'
           oracle:
             ranges:
               - '>=19 <20'
@@ -335,7 +365,7 @@ projects:
               - Confluence Data Center 10.0 supported platforms list Oracle 19c.
             sources:
               - *confluence_100_supported_platforms_source
-            lastVerified: '2026-11-23'
+            lastVerified: '2026-12-01'
           microsoft-sql-server:
             ranges:
               - '>=2019 <2020'
@@ -347,7 +377,7 @@ projects:
               - Azure SQL is also listed as supported but is not modeled here because it does not have a product version in the Atlassian matrix.
             sources:
               - *confluence_100_supported_platforms_source
-            lastVerified: '2026-11-23'
+            lastVerified: '2026-12-01'
       '9.5':
         dependencies:
           java:
@@ -360,7 +390,7 @@ projects:
               - Confluence Data Center 9.5 supported platforms list Java 17 as deprecated and Java 21 as supported for Oracle JRE/JDK and Temurin.
             sources:
               - *confluence_95_supported_platforms_source
-            lastVerified: '2026-11-23'
+            lastVerified: '2026-12-01'
           postgresql:
             ranges:
               - '>=15 <17'
@@ -370,7 +400,7 @@ projects:
               - Confluence Data Center 9.5 supported platforms list PostgreSQL 15 as deprecated and PostgreSQL 16 as supported.
             sources:
               - *confluence_95_supported_platforms_source
-            lastVerified: '2026-11-23'
+            lastVerified: '2026-12-01'
           amazon-aurora-postgresql:
             ranges:
               - '>=15 <17'
@@ -381,7 +411,7 @@ projects:
               - Atlassian notes that Amazon Aurora is only supported with Confluence Data Center.
             sources:
               - *confluence_95_supported_platforms_source
-            lastVerified: '2026-11-23'
+            lastVerified: '2026-12-01'
           azure-postgresql:
             ranges:
               - '>=15 <17'
@@ -392,18 +422,22 @@ projects:
               - Atlassian documents Azure PostgreSQL Flexible Server support for one primary node only.
             sources:
               - *confluence_95_supported_platforms_source
-            lastVerified: '2026-11-23'
+            lastVerified: '2026-12-01'
           mysql:
             ranges:
               - '>=8.4 <8.5'
+              - 8.4.13.1
             relationship: database
             confidence: high
             notes:
               - Confluence Data Center 9.5 supported platforms list MySQL 8.4.
               - Atlassian notes that Confluence will not work on MySQL variants such as MariaDB or Percona Server.
+              - Oracle defines four-part MySQL versions as updates within the same patch line without compatibility changes; the verified security updates are listed explicitly for version matching.
             sources:
               - *confluence_95_supported_platforms_source
-            lastVerified: '2026-11-23'
+              - *mysql_four_part_versioning
+              - *mysql_8_4_13_1
+            lastVerified: '2026-12-01'
           oracle:
             ranges:
               - '>=19 <20'
@@ -414,7 +448,7 @@ projects:
               - Confluence Data Center 9.5 supported platforms list Oracle 19c.
             sources:
               - *confluence_95_supported_platforms_source
-            lastVerified: '2026-11-23'
+            lastVerified: '2026-12-01'
           microsoft-sql-server:
             ranges:
               - '>=2019 <2020'
@@ -426,4 +460,4 @@ projects:
               - Azure SQL is also listed as supported but is not modeled here because it does not have a product version in the Atlassian matrix.
             sources:
               - *confluence_95_supported_platforms_source
-            lastVerified: '2026-11-23'
+            lastVerified: '2026-12-01'

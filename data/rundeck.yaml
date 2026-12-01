@@ -1,28 +1,44 @@
+x-mysql-four-part-versioning-source: &mysql_four_part_versioning
+  title: MySQL four-part versioning and compatibility policy
+  url: https://dev.mysql.com/doc/refman/8.4/en/mysql-releases.html
+  accessedAt: 2026-12-01
+x-mysql-8-4-13-1-source: &mysql_8_4_13_1
+  title: MySQL 8.4.13.1 security update
+  url: https://dev.mysql.com/doc/relnotes/mysql/8.4/en/news-8-4-13-1.html
+  accessedAt: 2026-12-01
+x-mysql-9-7-4-1-source: &mysql_9_7_4_1
+  title: MySQL 9.7.4.1 security update
+  url: https://dev.mysql.com/doc/relnotes/mysql/9.7/en/news-9-7-4-1.html
+  accessedAt: 2026-12-01
+x-mysql-26-10-0-1-source: &mysql_26_10_0_1
+  title: MySQL 26.10.0.1 security update
+  url: https://dev.mysql.com/doc/relnotes/mysql/26.10/en/news-26-10-0-1.html
+  accessedAt: 2026-12-01
 x-rundeck-63-system-requirements-source: &rundeck_63_system_requirements_source
   title: Rundeck 6.3 tagged system requirements
   url: https://github.com/rundeck/docs/blob/v6.3.0-20261022/docs/administration/install/system-requirements.md
-  accessedAt: '2026-11-23'
+  accessedAt: '2026-12-01'
 x-rundeck-62-system-requirements-source: &rundeck_62_system_requirements_source
   title: Rundeck 6.2 tagged system requirements
   url: https://github.com/rundeck/docs/blob/v6.2.1-20260909/docs/administration/install/system-requirements.md
-  accessedAt: '2026-11-23'
+  accessedAt: '2026-12-01'
 x-rundeck-61-system-requirements-source: &rundeck_61_system_requirements_source
   title: Rundeck 6.1 tagged system requirements
   url: https://github.com/rundeck/docs/blob/v6.1.0-20260803/docs/administration/install/system-requirements.md
-  accessedAt: '2026-11-23'
+  accessedAt: '2026-12-01'
 x-rundeck-60-system-requirements-source: &rundeck_60_system_requirements_source
   title: Rundeck 6.0 tagged system requirements
   url: https://github.com/rundeck/docs/blob/v6.0.1-20260715/docs/administration/install/system-requirements.md
-  accessedAt: '2026-11-23'
+  accessedAt: '2026-12-01'
 x-rundeck-mysql-source: &rundeck_mysql_source
   title: Rundeck MySQL Database Backend
   url: https://docs.rundeck.com/docs/administration/configuration/database/mysql.html
-  accessedAt: '2026-11-23'
+  accessedAt: '2026-12-01'
 
 x-rundeck-postgres-source: &rundeck_postgres_source
   title: Rundeck PostgreSQL Database Backend
   url: https://docs.rundeck.com/docs/administration/configuration/database/postgres.html
-  accessedAt: '2026-11-23'
+  accessedAt: '2026-12-01'
 
 projects:
   rundeck:
@@ -50,7 +66,7 @@ projects:
               - *rundeck_62_system_requirements_source
               - *rundeck_61_system_requirements_source
               - *rundeck_60_system_requirements_source
-            lastVerified: '2026-11-23'
+            lastVerified: '2026-12-01'
           mariadb:
             ranges:
               - '>=10.11.6'
@@ -63,25 +79,33 @@ projects:
               - *rundeck_62_system_requirements_source
               - *rundeck_61_system_requirements_source
               - *rundeck_60_system_requirements_source
-            lastVerified: '2026-11-23'
+            lastVerified: '2026-12-01'
             basis: recommended
           mysql:
             ranges:
               - '>=8.0.35 <8.1'
               - '>=8.4'
+              - 8.4.13.1
+              - 9.7.4.1
+              - 26.10.0.1
             relationship: database
             confidence: high
             notes:
               - Rundeck system requirements list MySQL 8.0.35 or newer and MySQL 8.4 or newer as recommended production database backends for Rundeck Open Source.
               - Rundeck MySQL backend documentation states that MySQL 8.4 is supported as of Rundeck 6.0.0.
               - Rundeck MySQL backend documentation recommends MySQL 8.0.35 or newer for the MySQL 8.0 line.
+              - Oracle defines four-part MySQL versions as updates within the same patch line without compatibility changes; the verified security updates are listed explicitly for version matching.
             sources:
               - *rundeck_63_system_requirements_source
               - *rundeck_62_system_requirements_source
               - *rundeck_mysql_source
               - *rundeck_61_system_requirements_source
               - *rundeck_60_system_requirements_source
-            lastVerified: '2026-11-23'
+              - *mysql_four_part_versioning
+              - *mysql_8_4_13_1
+              - *mysql_9_7_4_1
+              - *mysql_26_10_0_1
+            lastVerified: '2026-12-01'
             basis: recommended
           postgresql:
             ranges:
@@ -97,7 +121,7 @@ projects:
               - *rundeck_postgres_source
               - *rundeck_61_system_requirements_source
               - *rundeck_60_system_requirements_source
-            lastVerified: '2026-11-23'
+            lastVerified: '2026-12-01'
             basis: recommended
           microsoft-sql-server:
             ranges:
@@ -111,7 +135,7 @@ projects:
               - *rundeck_62_system_requirements_source
               - *rundeck_61_system_requirements_source
               - *rundeck_60_system_requirements_source
-            lastVerified: '2026-11-23'
+            lastVerified: '2026-12-01'
             basis: recommended
           oracle:
             ranges:
@@ -126,5 +150,5 @@ projects:
               - *rundeck_62_system_requirements_source
               - *rundeck_61_system_requirements_source
               - *rundeck_60_system_requirements_source
-            lastVerified: '2026-11-23'
+            lastVerified: '2026-12-01'
             basis: recommended
