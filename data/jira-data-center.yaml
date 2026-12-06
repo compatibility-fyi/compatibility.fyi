@@ -1,40 +1,35 @@
 x-mysql-four-part-versioning-source: &mysql_four_part_versioning
   title: MySQL four-part versioning and compatibility policy
   url: https://dev.mysql.com/doc/refman/8.4/en/mysql-releases.html
-  accessedAt: 2026-12-01
+  accessedAt: 2026-12-06
 x-mysql-8-4-13-1-source: &mysql_8_4_13_1
   title: MySQL 8.4.13.1 security update
   url: https://dev.mysql.com/doc/relnotes/mysql/8.4/en/news-8-4-13-1.html
-  accessedAt: 2026-12-01
+  accessedAt: 2026-12-06
 x-jira-113-supported-platforms-source: &jira_113_supported_platforms_source
   title: Jira Data Center 11.3 Supported Platforms
   url: https://confluence.atlassian.com/adminjiraserver/supported-platforms-938846830.html
-  accessedAt: '2026-12-01'
+  accessedAt: '2026-12-06'
 
 x-jira-112-supported-platforms-source: &jira_112_supported_platforms_source
   title: Jira Data Center 11.2 Supported Platforms
   url: https://confluence.atlassian.com/adminjiraserver112/supported-platforms-1688896332.html
-  accessedAt: '2026-12-01'
+  accessedAt: '2026-12-06'
 
 x-jira-111-supported-platforms-source: &jira_111_supported_platforms_source
   title: Jira Data Center 11.1 Supported Platforms
   url: https://confluence.atlassian.com/adminjiraserver111/supported-platforms-1652461197.html
-  accessedAt: '2026-12-01'
+  accessedAt: '2026-12-06'
 
 x-jira-110-supported-platforms-source: &jira_110_supported_platforms_source
   title: Jira Data Center 11.0 Supported Platforms
   url: https://confluence.atlassian.com/adminjiraserver110/supported-platforms-1627459680.html
-  accessedAt: '2026-12-01'
+  accessedAt: '2026-12-06'
 
 x-jira-107-supported-platforms-source: &jira_107_supported_platforms_source
   title: Jira Data Center 10.7 Supported Platforms
   url: https://confluence.atlassian.com/adminjiraserver107/supported-platforms-1595114190.html
-  accessedAt: '2026-12-01'
-
-x-jira-103-supported-platforms-source: &jira_103_supported_platforms_source
-  title: Jira Data Center 10.3 Supported Platforms
-  url: https://confluence.atlassian.com/adminjiraserver103/supported-platforms-1489806894.html
-  accessedAt: '2026-12-01'
+  accessedAt: '2026-12-06'
 
 projects:
   jira-data-center:
@@ -58,7 +53,7 @@ projects:
               - Jira Data Center 11.3 supported platforms list Java 21 runtime level for Oracle JRE/JDK and Eclipse Temurin.
             sources:
               - *jira_113_supported_platforms_source
-            lastVerified: '2026-12-01'
+            lastVerified: '2026-12-06'
           postgresql:
             ranges:
               - '>=16 <18'
@@ -68,7 +63,7 @@ projects:
               - Jira Data Center 11.3 supported platforms list PostgreSQL 16 and 17.
             sources:
               - *jira_113_supported_platforms_source
-            lastVerified: '2026-12-01'
+            lastVerified: '2026-12-06'
           amazon-aurora-postgresql:
             ranges:
               - '>=16 <18'
@@ -79,7 +74,7 @@ projects:
               - Atlassian notes that Amazon Aurora support is Data Center only and only for a PostgreSQL-compatible clustered database with one writer.
             sources:
               - *jira_113_supported_platforms_source
-            lastVerified: '2026-12-01'
+            lastVerified: '2026-12-06'
           mysql:
             ranges:
               - '>=8.4 <8.5'
@@ -94,7 +89,7 @@ projects:
               - *jira_113_supported_platforms_source
               - *mysql_four_part_versioning
               - *mysql_8_4_13_1
-            lastVerified: '2026-12-01'
+            lastVerified: '2026-12-06'
           oracle:
             ranges:
               - '>=19 <20'
@@ -108,7 +103,7 @@ projects:
               - Atlassian notes that Jira will not work on Oracle Database Express Editions or Oracle Advanced Compression Option.
             sources:
               - *jira_113_supported_platforms_source
-            lastVerified: '2026-12-01'
+            lastVerified: '2026-12-06'
           microsoft-sql-server:
             ranges:
               - '>=2019 <2020'
@@ -120,7 +115,7 @@ projects:
               - Azure SQL is also listed as supported but is not modeled here because it does not have a product version in the Atlassian matrix.
             sources:
               - *jira_113_supported_platforms_source
-            lastVerified: '2026-12-01'
+            lastVerified: '2026-12-06'
       '11.2':
         dependencies:
           java:
@@ -132,7 +127,7 @@ projects:
               - Jira Data Center 11.2 supported platforms list Java 21 runtime level for Oracle JRE/JDK and Eclipse Temurin.
             sources:
               - *jira_112_supported_platforms_source
-            lastVerified: '2026-12-01'
+            lastVerified: '2026-12-06'
           postgresql:
             ranges:
               - '>=16 <18'
@@ -142,7 +137,7 @@ projects:
               - Jira Data Center 11.2 supported platforms list PostgreSQL 16 and 17.
             sources:
               - *jira_112_supported_platforms_source
-            lastVerified: '2026-12-01'
+            lastVerified: '2026-12-06'
           amazon-aurora-postgresql:
             ranges:
               - '>=16 <18'
@@ -153,7 +148,7 @@ projects:
               - Atlassian notes that Amazon Aurora support is Data Center only and only for a PostgreSQL-compatible clustered database with one writer.
             sources:
               - *jira_112_supported_platforms_source
-            lastVerified: '2026-12-01'
+            lastVerified: '2026-12-06'
           mysql:
             ranges:
               - '>=8.4 <8.5'
@@ -168,7 +163,7 @@ projects:
               - *jira_112_supported_platforms_source
               - *mysql_four_part_versioning
               - *mysql_8_4_13_1
-            lastVerified: '2026-12-01'
+            lastVerified: '2026-12-06'
           oracle:
             ranges:
               - '>=19 <20'
@@ -182,7 +177,7 @@ projects:
               - Atlassian notes that Jira will not work on Oracle Database Express Editions or Oracle Advanced Compression Option.
             sources:
               - *jira_112_supported_platforms_source
-            lastVerified: '2026-12-01'
+            lastVerified: '2026-12-06'
           microsoft-sql-server:
             ranges:
               - '>=2019 <2020'
@@ -194,7 +189,7 @@ projects:
               - Azure SQL is also listed as supported but is not modeled here because it does not have a product version in the Atlassian matrix.
             sources:
               - *jira_112_supported_platforms_source
-            lastVerified: '2026-12-01'
+            lastVerified: '2026-12-06'
       '11.1':
         dependencies:
           java:
@@ -206,7 +201,7 @@ projects:
               - Jira Data Center 11.1 supported platforms list Java 21 runtime level for Oracle JRE/JDK and Eclipse Temurin.
             sources:
               - *jira_111_supported_platforms_source
-            lastVerified: '2026-12-01'
+            lastVerified: '2026-12-06'
           postgresql:
             ranges:
               - '>=16 <18'
@@ -216,7 +211,7 @@ projects:
               - Jira Data Center 11.1 supported platforms list PostgreSQL 16 and 17.
             sources:
               - *jira_111_supported_platforms_source
-            lastVerified: '2026-12-01'
+            lastVerified: '2026-12-06'
           amazon-aurora-postgresql:
             ranges:
               - '>=16 <18'
@@ -227,7 +222,7 @@ projects:
               - Atlassian notes that Amazon Aurora support is Data Center only and only for a PostgreSQL-compatible clustered database with one writer.
             sources:
               - *jira_111_supported_platforms_source
-            lastVerified: '2026-12-01'
+            lastVerified: '2026-12-06'
           mysql:
             ranges:
               - '>=8.4 <8.5'
@@ -242,7 +237,7 @@ projects:
               - *jira_111_supported_platforms_source
               - *mysql_four_part_versioning
               - *mysql_8_4_13_1
-            lastVerified: '2026-12-01'
+            lastVerified: '2026-12-06'
           oracle:
             ranges:
               - '>=19 <20'
@@ -256,7 +251,7 @@ projects:
               - Atlassian notes that Jira will not work on Oracle Database Express Editions or Oracle Advanced Compression Option.
             sources:
               - *jira_111_supported_platforms_source
-            lastVerified: '2026-12-01'
+            lastVerified: '2026-12-06'
           microsoft-sql-server:
             ranges:
               - '>=2019 <2020'
@@ -268,7 +263,7 @@ projects:
               - Azure SQL is also listed as supported but is not modeled here because it does not have a product version in the Atlassian matrix.
             sources:
               - *jira_111_supported_platforms_source
-            lastVerified: '2026-12-01'
+            lastVerified: '2026-12-06'
       '11.0':
         dependencies:
           java:
@@ -280,7 +275,7 @@ projects:
               - Jira Data Center 11.0 supported platforms list Java 21 runtime level for Oracle JRE/JDK and Eclipse Temurin.
             sources:
               - *jira_110_supported_platforms_source
-            lastVerified: '2026-12-01'
+            lastVerified: '2026-12-06'
           postgresql:
             ranges:
               - '>=16 <18'
@@ -290,7 +285,7 @@ projects:
               - Jira Data Center 11.0 supported platforms list PostgreSQL 16 and 17.
             sources:
               - *jira_110_supported_platforms_source
-            lastVerified: '2026-12-01'
+            lastVerified: '2026-12-06'
           amazon-aurora-postgresql:
             ranges:
               - '>=16 <18'
@@ -301,7 +296,7 @@ projects:
               - Atlassian notes that Amazon Aurora support is Data Center only and only for a PostgreSQL-compatible clustered database with one writer.
             sources:
               - *jira_110_supported_platforms_source
-            lastVerified: '2026-12-01'
+            lastVerified: '2026-12-06'
           mysql:
             ranges:
               - '>=8.4 <8.5'
@@ -316,7 +311,7 @@ projects:
               - *jira_110_supported_platforms_source
               - *mysql_four_part_versioning
               - *mysql_8_4_13_1
-            lastVerified: '2026-12-01'
+            lastVerified: '2026-12-06'
           oracle:
             ranges:
               - '>=19 <20'
@@ -330,7 +325,7 @@ projects:
               - Atlassian notes that Jira will not work on Oracle Database Express Editions or Oracle Advanced Compression Option.
             sources:
               - *jira_110_supported_platforms_source
-            lastVerified: '2026-12-01'
+            lastVerified: '2026-12-06'
           microsoft-sql-server:
             ranges:
               - '>=2019 <2020'
@@ -342,7 +337,7 @@ projects:
               - Azure SQL is also listed as supported but is not modeled here because it does not have a product version in the Atlassian matrix.
             sources:
               - *jira_110_supported_platforms_source
-            lastVerified: '2026-12-01'
+            lastVerified: '2026-12-06'
       '10.7':
         dependencies:
           java:
@@ -355,7 +350,7 @@ projects:
               - Jira Data Center 10.7 supported platforms list Java 21 runtime level as supported and JDK 17 as deprecated for Oracle JRE/JDK and Eclipse Temurin.
             sources:
               - *jira_107_supported_platforms_source
-            lastVerified: '2026-12-01'
+            lastVerified: '2026-12-06'
           postgresql:
             ranges:
               - '>=12 <17'
@@ -365,7 +360,7 @@ projects:
               - Jira Data Center 10.7 supported platforms list PostgreSQL 16 as supported and PostgreSQL 12 through 15 as deprecated.
             sources:
               - *jira_107_supported_platforms_source
-            lastVerified: '2026-12-01'
+            lastVerified: '2026-12-06'
           amazon-aurora-postgresql:
             ranges:
               - '>=12 <17'
@@ -376,7 +371,7 @@ projects:
               - Atlassian notes that Amazon Aurora support is Data Center only and only for a PostgreSQL-compatible clustered database with one writer.
             sources:
               - *jira_107_supported_platforms_source
-            lastVerified: '2026-12-01'
+            lastVerified: '2026-12-06'
           mysql:
             ranges:
               - '>=8 <8.1'
@@ -392,7 +387,7 @@ projects:
               - *jira_107_supported_platforms_source
               - *mysql_four_part_versioning
               - *mysql_8_4_13_1
-            lastVerified: '2026-12-01'
+            lastVerified: '2026-12-06'
           oracle:
             ranges:
               - '>=18 <20'
@@ -407,7 +402,7 @@ projects:
               - Atlassian notes that Jira will not work on Oracle Database Express Editions or Oracle Advanced Compression Option.
             sources:
               - *jira_107_supported_platforms_source
-            lastVerified: '2026-12-01'
+            lastVerified: '2026-12-06'
           microsoft-sql-server:
             ranges:
               - '>=2017 <2018'
@@ -420,168 +415,4 @@ projects:
               - Azure SQL is also listed as supported but is not modeled here because it does not have a product version in the Atlassian matrix.
             sources:
               - *jira_107_supported_platforms_source
-            lastVerified: '2026-12-01'
-      '>=10.3.7 <10.4':
-        dependencies:
-          java:
-            ranges:
-              - '>=17 <18'
-              - '>=21 <22'
-            relationship: runtime
-            confidence: high
-            notes:
-              - Jira Data Center 10.3.7 and later 10.3.x supported platforms list Java 17 and Java 21.
-              - Jira 10.3.7 and later 10.3.x versions also support Java 21 runtime level; this patch-gated support is not modeled at the broad 10.3 row.
-            sources:
-              - *jira_103_supported_platforms_source
-            lastVerified: '2026-12-01'
-          postgresql:
-            ranges:
-              - '>=12 <17'
-            relationship: database
-            confidence: high
-            notes:
-              - Jira Data Center 10.3.7 and later 10.3.x supported platforms list PostgreSQL 12 through 16.
-              - Jira 10.3.7 and later 10.3.x versions also support PostgreSQL 16; this patch-gated support is not modeled at the broad 10.3 row.
-            sources:
-              - *jira_103_supported_platforms_source
-            lastVerified: '2026-12-01'
-          amazon-aurora-postgresql:
-            ranges:
-              - '>=12 <17'
-            relationship: database
-            confidence: high
-            notes:
-              - Jira Data Center 10.3.7 and later 10.3.x supported platforms list Amazon Aurora PostgreSQL 12 through 16.
-              - Jira 10.3.7 and later 10.3.x versions also support Amazon Aurora PostgreSQL 16; this patch-gated support is not modeled at the broad 10.3 row.
-              - Atlassian notes that Amazon Aurora support is Data Center only and only for a PostgreSQL-compatible clustered database with one writer.
-            sources:
-              - *jira_103_supported_platforms_source
-            lastVerified: '2026-12-01'
-          mysql:
-            ranges:
-              - '>=8 <8.1'
-              - '>=8.4 <8.5'
-              - 8.4.13.1
-            relationship: database
-            confidence: high
-            notes:
-              - Jira Data Center 10.3.7 and later 10.3.x supported platforms list MySQL 8.0 and 8.4.
-              - Jira 10.3.7 and later 10.3.x versions also support MySQL 8.4; this patch-gated support is not modeled at the broad 10.3 row.
-              - Atlassian notes that Jira will not work on MariaDB or PerconaDB.
-              - Oracle defines four-part MySQL versions as updates within the same patch line without compatibility changes; the verified security updates are listed explicitly for version matching.
-            sources:
-              - *jira_103_supported_platforms_source
-              - *mysql_four_part_versioning
-              - *mysql_8_4_13_1
-            lastVerified: '2026-12-01'
-          oracle:
-            ranges:
-              - '>=18 <20'
-              - 18c
-              - 19c
-              - '>=23 <24'
-              - 23ai
-            relationship: database
-            confidence: high
-            notes:
-              - Jira Data Center 10.3.7 and later 10.3.x supported platforms list Oracle 18c, 19c, and 23ai.
-              - Jira 10.3.7 and later 10.3.x versions also support Oracle 23ai; this patch-gated support is not modeled at the broad 10.3 row.
-              - Atlassian notes that Jira will not work on Oracle Database Express Editions or Oracle Advanced Compression Option.
-            sources:
-              - *jira_103_supported_platforms_source
-            lastVerified: '2026-12-01'
-          microsoft-sql-server:
-            ranges:
-              - '>=2017 <2018'
-              - '>=2019 <2020'
-              - '>=2022 <2023'
-            relationship: database
-            confidence: high
-            notes:
-              - Jira Data Center 10.3 supported platforms list SQL Server 2017, 2019, and 2022.
-              - Azure SQL is also listed as supported but is not modeled here because it does not have a product version in the Atlassian matrix.
-            sources:
-              - *jira_103_supported_platforms_source
-            lastVerified: '2026-12-01'
-      '>=10.3.0 <10.3.7':
-        dependencies:
-          java:
-            ranges:
-              - '>=17 <18'
-            relationship: runtime
-            confidence: high
-            notes:
-              - Jira Data Center 10.3 supported platforms list JDK 17 for Oracle JRE/JDK and Eclipse Temurin.
-              - Jira 10.3.7 and later 10.3.x versions also support Java 21 runtime level; this patch-gated support is not modeled at the broad 10.3 row.
-              - This row covers Jira 10.3.0 through 10.3.6, before the platform additions in 10.3.7.
-            sources:
-              - *jira_103_supported_platforms_source
-            lastVerified: '2026-12-01'
-          postgresql:
-            ranges:
-              - '>=12 <16'
-            relationship: database
-            confidence: high
-            notes:
-              - Jira Data Center 10.3 supported platforms list PostgreSQL 15 as supported and PostgreSQL 12 through 14 as deprecated.
-              - Jira 10.3.7 and later 10.3.x versions also support PostgreSQL 16; this patch-gated support is not modeled at the broad 10.3 row.
-              - This row covers Jira 10.3.0 through 10.3.6, before the platform additions in 10.3.7.
-            sources:
-              - *jira_103_supported_platforms_source
-            lastVerified: '2026-12-01'
-          amazon-aurora-postgresql:
-            ranges:
-              - '>=12 <16'
-            relationship: database
-            confidence: high
-            notes:
-              - Jira Data Center 10.3 supported platforms list Amazon Aurora PostgreSQL 15 as supported and PostgreSQL 12 through 14 as deprecated.
-              - Jira 10.3.7 and later 10.3.x versions also support Amazon Aurora PostgreSQL 16; this patch-gated support is not modeled at the broad 10.3 row.
-              - Atlassian notes that Amazon Aurora support is Data Center only and only for a PostgreSQL-compatible clustered database with one writer.
-              - This row covers Jira 10.3.0 through 10.3.6, before the platform additions in 10.3.7.
-            sources:
-              - *jira_103_supported_platforms_source
-            lastVerified: '2026-12-01'
-          mysql:
-            ranges:
-              - '>=8 <8.1'
-            relationship: database
-            confidence: high
-            notes:
-              - Jira Data Center 10.3 supported platforms list MySQL 8.0.
-              - Jira 10.3.7 and later 10.3.x versions also support MySQL 8.4; this patch-gated support is not modeled at the broad 10.3 row.
-              - Atlassian notes that Jira will not work on MariaDB or PerconaDB.
-              - This row covers Jira 10.3.0 through 10.3.6, before the platform additions in 10.3.7.
-            sources:
-              - *jira_103_supported_platforms_source
-            lastVerified: '2026-12-01'
-          oracle:
-            ranges:
-              - '>=18 <20'
-              - '18c'
-              - '19c'
-            relationship: database
-            confidence: high
-            notes:
-              - Jira Data Center 10.3 supported platforms list Oracle 19c as supported and Oracle 18c as deprecated.
-              - Jira 10.3.7 and later 10.3.x versions also support Oracle 23ai; this patch-gated support is not modeled at the broad 10.3 row.
-              - Atlassian notes that Jira will not work on Oracle Database Express Editions or Oracle Advanced Compression Option.
-              - This row covers Jira 10.3.0 through 10.3.6, before the platform additions in 10.3.7.
-            sources:
-              - *jira_103_supported_platforms_source
-            lastVerified: '2026-12-01'
-          microsoft-sql-server:
-            ranges:
-              - '>=2017 <2018'
-              - '>=2019 <2020'
-              - '>=2022 <2023'
-            relationship: database
-            confidence: high
-            notes:
-              - Jira Data Center 10.3 supported platforms list SQL Server 2017, 2019, and 2022.
-              - Azure SQL is also listed as supported but is not modeled here because it does not have a product version in the Atlassian matrix.
-              - This row covers Jira 10.3.0 through 10.3.6, before the platform additions in 10.3.7.
-            sources:
-              - *jira_103_supported_platforms_source
-            lastVerified: '2026-12-01'
+            lastVerified: '2026-12-06'

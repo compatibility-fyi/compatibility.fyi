@@ -3,6 +3,51 @@ import { checkCompatibility, checkCompoundCompatibility } from '../src/lib/engin
 import { dataset } from './fixtures/compatibility';
 
 describe('compatibility engine', () => {
+  it('keeps build-specific releases separate when their dependency coverage differs', () => {
+    const buildDataset = structuredClone(dataset);
+    const evidence = buildDataset.projects.sample.versions['1'].dependencies.database;
+    buildDataset.projects.sample.versions = {
+      '1.36.6+rke2r2': {
+        dependencies: { architecture: { ...evidence, ranges: ['arm64'] } },
+      },
+      '1.36.6+rke2r1': {
+        dependencies: { sles: { ...evidence, ranges: ['15.7'] } },
+      },
+    };
+    const request = {
+      project: 'sample',
+      version: 'v1.36.6+rke2r1',
+      dependency: 'sles',
+      dependencyVersion: '15.7',
+    };
+
+    expect(checkCompatibility(buildDataset, request)).toMatchObject({
+      compatible: 'compatible',
+      matchedRange: '15.7',
+    });
+    expect(
+      checkCompatibility(buildDataset, { ...request, version: '1.36.6+rke2r2' }),
+    ).toMatchObject({ compatible: 'unknown', reason: 'dependency-not-found' });
+    for (const version of ['1.36.6+rke2r3', '1.36.6']) {
+      expect(checkCompatibility(buildDataset, { ...request, version })).toMatchObject({
+        compatible: 'unknown',
+        reason: 'project-version-not-found',
+      });
+    }
+
+    buildDataset.projects.sample.versions['1.36'] = {
+      dependencies: { sles: { ...evidence, ranges: ['15.6'] } },
+    };
+    expect(checkCompatibility(buildDataset, request).matchedRange).toBe('15.7');
+    expect(
+      checkCompatibility(buildDataset, {
+        ...request,
+        version: '1.36.6+rke2r3',
+        dependencyVersion: '15.6',
+      }),
+    ).toMatchObject({ compatible: 'compatible', matchedRange: '15.6' });
+  });
+
   it.each(['supported', 'tested', 'recommended', 'bundled'] as const)(
     'distinguishes %s evidence from a compatibility verdict',
     (basis) => {

@@ -26,6 +26,12 @@ describe('version utilities', () => {
     expect(versionsEqual('9.4.4', '9.4.3')).toBe(false);
   });
 
+  it('preserves release build identifiers while retaining semver range behavior', () => {
+    expect(normalizeVersion('v1.36.6+rke2r1').semver).toBe('1.36.6+rke2r1');
+    expect(normalizeVersion('distroless-v1.36.6+rke2r2').normalized).toBe('1.36.6+rke2r2');
+    expect(versionSatisfiesRange('v1.36.6+rke2r1', '>=1.36 <1.37')).toBe(true);
+  });
+
   it('keeps hash-like versions as exact strings', () => {
     expect(versionSatisfiesRange('fe26676d', 'fe26676d')).toBe(true);
     expect(versionSatisfiesRange('fe26676d', '3fb70258')).toBe(false);

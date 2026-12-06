@@ -133,7 +133,12 @@ function findVersionKey(versions: string[], requestedVersion: string): string | 
   return (
     [...versions]
       .sort((left, right) => versionSpecificity(right) - versionSpecificity(left))
-      .find((version) => versionSatisfiesRange(requestedVersion, version)) ?? null
+      .find(
+        (version) =>
+          // Build-qualified selectors identify a release, unlike ordinary semver ranges.
+          !normalizeVersion(version).semver?.includes('+') &&
+          versionSatisfiesRange(requestedVersion, version),
+      ) ?? null
   );
 }
 

@@ -1,11 +1,11 @@
 x-mysql-four-part-versioning-source: &mysql_four_part_versioning
   title: MySQL four-part versioning and compatibility policy
   url: https://dev.mysql.com/doc/refman/8.4/en/mysql-releases.html
-  accessedAt: 2026-12-01
+  accessedAt: 2026-12-06
 x-mysql-8-4-13-1-source: &mysql_8_4_13_1
   title: MySQL 8.4.13.1 security update
   url: https://dev.mysql.com/doc/relnotes/mysql/8.4/en/news-8-4-13-1.html
-  accessedAt: 2026-12-01
+  accessedAt: 2026-12-06
 projects:
   grafana:
     name: Grafana
@@ -29,14 +29,14 @@ projects:
               - &a1
                 title: Grafana 13.3.2 installation requirements
                 url: https://github.com/grafana/grafana/blob/v13.3.2/docs/sources/setup-grafana/installation/_index.md
-                accessedAt: 2026-12-01
+                accessedAt: 2026-12-06
               - title: PostgreSQL versioning policy and supported releases
                 url: https://www.postgresql.org/support/versioning/
-                accessedAt: 2026-12-01
+                accessedAt: 2026-12-06
               - title: Grafana 13.3.2 release
                 url: https://github.com/grafana/grafana/releases/tag/v13.3.2
-                accessedAt: 2026-12-01
-            lastVerified: 2026-12-01
+                accessedAt: 2026-12-06
+            lastVerified: 2026-12-06
           sqlite:
             ranges:
               - '3'
@@ -47,7 +47,7 @@ projects:
               - SQLite is not recommended for production environments; the tagged requirements limit its recommended use to local development and small evaluation instances.
             sources:
               - *a1
-            lastVerified: 2026-12-01
+            lastVerified: 2026-12-06
           mysql:
             ranges:
               - '8.4'
@@ -63,13 +63,13 @@ projects:
               - *a1
               - title: MySQL LTS release support policy
                 url: https://dev.mysql.com/doc/refman/8.4/en/mysql-releases.html
-                accessedAt: 2026-12-01
+                accessedAt: 2026-12-06
               - title: MySQL 8.4.0 LTS release notes
                 url: https://dev.mysql.com/doc/relnotes/mysql/8.4/en/news-8-4-0.html
-                accessedAt: 2026-12-01
+                accessedAt: 2026-12-06
               - *mysql_four_part_versioning
               - *mysql_8_4_13_1
-            lastVerified: 2026-12-01
+            lastVerified: 2026-12-06
       '>=13.3.0 <13.3.2':
         dependencies:
           postgresql:
@@ -84,11 +84,11 @@ projects:
               - &a2
                 title: Grafana 13.3.1 installation requirements
                 url: https://github.com/grafana/grafana/blob/v13.3.1/docs/sources/setup-grafana/installation/_index.md
-                accessedAt: 2026-12-01
+                accessedAt: 2026-12-06
               - title: PostgreSQL versioning policy and supported releases
                 url: https://www.postgresql.org/support/versioning/
-                accessedAt: 2026-12-01
-            lastVerified: 2026-12-01
+                accessedAt: 2026-12-06
+            lastVerified: 2026-12-06
           sqlite:
             ranges:
               - '3'
@@ -99,7 +99,7 @@ projects:
               - SQLite is not recommended for production environments; the tagged requirements limit its recommended use to local development and small evaluation instances.
             sources:
               - *a2
-            lastVerified: 2026-12-01
+            lastVerified: 2026-12-06
           mysql:
             ranges:
               - '8.4'
@@ -115,13 +115,13 @@ projects:
               - *a2
               - title: MySQL LTS release support policy
                 url: https://dev.mysql.com/doc/refman/8.4/en/mysql-releases.html
-                accessedAt: 2026-12-01
+                accessedAt: 2026-12-06
               - title: MySQL 8.4.0 LTS release notes
                 url: https://dev.mysql.com/doc/relnotes/mysql/8.4/en/news-8-4-0.html
-                accessedAt: 2026-12-01
+                accessedAt: 2026-12-06
               - *mysql_four_part_versioning
               - *mysql_8_4_13_1
-            lastVerified: 2026-12-01
+            lastVerified: 2026-12-06
       '>=13.2.7 <13.3':
         dependencies:
           postgresql:
@@ -136,14 +136,14 @@ projects:
               - &a3
                 title: Grafana 13.2.7 installation requirements
                 url: https://github.com/grafana/grafana/blob/v13.2.7/docs/sources/setup-grafana/installation/_index.md
-                accessedAt: 2026-12-01
+                accessedAt: 2026-12-06
               - title: PostgreSQL versioning policy and supported releases
                 url: https://www.postgresql.org/support/versioning/
-                accessedAt: 2026-12-01
+                accessedAt: 2026-12-06
               - title: Grafana 13.2.7 release
                 url: https://github.com/grafana/grafana/releases/tag/v13.2.7
-                accessedAt: 2026-12-01
-            lastVerified: 2026-12-01
+                accessedAt: 2026-12-06
+            lastVerified: 2026-12-06
           sqlite:
             ranges:
               - '3'
@@ -154,7 +154,7 @@ projects:
               - SQLite is not recommended for production environments; the tagged requirements limit its recommended use to local development and small evaluation instances.
             sources:
               - *a3
-            lastVerified: 2026-12-01
+            lastVerified: 2026-12-06
           mysql:
             ranges:
               - '8.4'
@@ -170,13 +170,13 @@ projects:
               - *a3
               - title: MySQL LTS release support policy
                 url: https://dev.mysql.com/doc/refman/8.4/en/mysql-releases.html
-                accessedAt: 2026-12-01
+                accessedAt: 2026-12-06
               - title: MySQL 8.4.0 LTS release notes
                 url: https://dev.mysql.com/doc/relnotes/mysql/8.4/en/news-8-4-0.html
-                accessedAt: 2026-12-01
+                accessedAt: 2026-12-06
               - *mysql_four_part_versioning
               - *mysql_8_4_13_1
-            lastVerified: 2026-12-01
+            lastVerified: 2026-12-06
       '>=13.2.0 <13.2.7':
         dependencies:
           postgresql:
@@ -191,11 +191,11 @@ projects:
               - &a4
                 title: Grafana 13.2.6 installation requirements
                 url: https://github.com/grafana/grafana/blob/v13.2.6/docs/sources/setup-grafana/installation/_index.md
-                accessedAt: 2026-12-01
+                accessedAt: 2026-12-06
               - title: PostgreSQL versioning policy and supported releases
                 url: https://www.postgresql.org/support/versioning/
-                accessedAt: 2026-12-01
-            lastVerified: 2026-12-01
+                accessedAt: 2026-12-06
+            lastVerified: 2026-12-06
           sqlite:
             ranges:
               - '3'
@@ -206,7 +206,7 @@ projects:
               - SQLite is not recommended for production environments; the tagged requirements limit its recommended use to local development and small evaluation instances.
             sources:
               - *a4
-            lastVerified: 2026-12-01
+            lastVerified: 2026-12-06
           mysql:
             ranges:
               - '8.4'
@@ -222,13 +222,13 @@ projects:
               - *a4
               - title: MySQL LTS release support policy
                 url: https://dev.mysql.com/doc/refman/8.4/en/mysql-releases.html
-                accessedAt: 2026-12-01
+                accessedAt: 2026-12-06
               - title: MySQL 8.4.0 LTS release notes
                 url: https://dev.mysql.com/doc/relnotes/mysql/8.4/en/news-8-4-0.html
-                accessedAt: 2026-12-01
+                accessedAt: 2026-12-06
               - *mysql_four_part_versioning
               - *mysql_8_4_13_1
-            lastVerified: 2026-12-01
+            lastVerified: 2026-12-06
       '>=13.1.11 <13.2':
         dependencies:
           postgresql:
@@ -243,14 +243,14 @@ projects:
               - &a5
                 title: Grafana 13.1.11 installation requirements
                 url: https://github.com/grafana/grafana/blob/v13.1.11/docs/sources/setup-grafana/installation/_index.md
-                accessedAt: 2026-12-01
+                accessedAt: 2026-12-06
               - title: PostgreSQL versioning policy and supported releases
                 url: https://www.postgresql.org/support/versioning/
-                accessedAt: 2026-12-01
+                accessedAt: 2026-12-06
               - title: Grafana 13.1.11 release
                 url: https://github.com/grafana/grafana/releases/tag/v13.1.11
-                accessedAt: 2026-12-01
-            lastVerified: 2026-12-01
+                accessedAt: 2026-12-06
+            lastVerified: 2026-12-06
           sqlite:
             ranges:
               - '3'
@@ -261,7 +261,7 @@ projects:
               - SQLite is not recommended for production environments; the tagged requirements limit its recommended use to local development and small evaluation instances.
             sources:
               - *a5
-            lastVerified: 2026-12-01
+            lastVerified: 2026-12-06
           mysql:
             ranges:
               - '8.4'
@@ -277,13 +277,13 @@ projects:
               - *a5
               - title: MySQL LTS release support policy
                 url: https://dev.mysql.com/doc/refman/8.4/en/mysql-releases.html
-                accessedAt: 2026-12-01
+                accessedAt: 2026-12-06
               - title: MySQL 8.4.0 LTS release notes
                 url: https://dev.mysql.com/doc/relnotes/mysql/8.4/en/news-8-4-0.html
-                accessedAt: 2026-12-01
+                accessedAt: 2026-12-06
               - *mysql_four_part_versioning
               - *mysql_8_4_13_1
-            lastVerified: 2026-12-01
+            lastVerified: 2026-12-06
       '>=13.1.0 <13.1.11':
         dependencies:
           postgresql:
@@ -298,11 +298,11 @@ projects:
               - &a6
                 title: Grafana 13.1.10 installation requirements
                 url: https://github.com/grafana/grafana/blob/v13.1.10/docs/sources/setup-grafana/installation/_index.md
-                accessedAt: 2026-12-01
+                accessedAt: 2026-12-06
               - title: PostgreSQL versioning policy and supported releases
                 url: https://www.postgresql.org/support/versioning/
-                accessedAt: 2026-12-01
-            lastVerified: 2026-12-01
+                accessedAt: 2026-12-06
+            lastVerified: 2026-12-06
           sqlite:
             ranges:
               - '3'
@@ -313,7 +313,7 @@ projects:
               - SQLite is not recommended for production environments; the tagged requirements limit its recommended use to local development and small evaluation instances.
             sources:
               - *a6
-            lastVerified: 2026-12-01
+            lastVerified: 2026-12-06
           mysql:
             ranges:
               - '8.4'
@@ -329,13 +329,13 @@ projects:
               - *a6
               - title: MySQL LTS release support policy
                 url: https://dev.mysql.com/doc/refman/8.4/en/mysql-releases.html
-                accessedAt: 2026-12-01
+                accessedAt: 2026-12-06
               - title: MySQL 8.4.0 LTS release notes
                 url: https://dev.mysql.com/doc/relnotes/mysql/8.4/en/news-8-4-0.html
-                accessedAt: 2026-12-01
+                accessedAt: 2026-12-06
               - *mysql_four_part_versioning
               - *mysql_8_4_13_1
-            lastVerified: 2026-12-01
+            lastVerified: 2026-12-06
       '>=13.0.14 <13.1':
         dependencies:
           postgresql:
@@ -350,14 +350,14 @@ projects:
               - &a7
                 title: Grafana 13.0.14 installation requirements
                 url: https://github.com/grafana/grafana/blob/v13.0.14/docs/sources/setup-grafana/installation/_index.md
-                accessedAt: 2026-12-01
+                accessedAt: 2026-12-06
               - title: PostgreSQL versioning policy and supported releases
                 url: https://www.postgresql.org/support/versioning/
-                accessedAt: 2026-12-01
+                accessedAt: 2026-12-06
               - title: Grafana 13.0.14 release
                 url: https://github.com/grafana/grafana/releases/tag/v13.0.14
-                accessedAt: 2026-12-01
-            lastVerified: 2026-12-01
+                accessedAt: 2026-12-06
+            lastVerified: 2026-12-06
           sqlite:
             ranges:
               - '3'
@@ -368,7 +368,7 @@ projects:
               - SQLite is not recommended for production environments; the tagged requirements limit its recommended use to local development and small evaluation instances.
             sources:
               - *a7
-            lastVerified: 2026-12-01
+            lastVerified: 2026-12-06
           mysql:
             ranges:
               - '8.4'
@@ -384,13 +384,13 @@ projects:
               - *a7
               - title: MySQL LTS release support policy
                 url: https://dev.mysql.com/doc/refman/8.4/en/mysql-releases.html
-                accessedAt: 2026-12-01
+                accessedAt: 2026-12-06
               - title: MySQL 8.4.0 LTS release notes
                 url: https://dev.mysql.com/doc/relnotes/mysql/8.4/en/news-8-4-0.html
-                accessedAt: 2026-12-01
+                accessedAt: 2026-12-06
               - *mysql_four_part_versioning
               - *mysql_8_4_13_1
-            lastVerified: 2026-12-01
+            lastVerified: 2026-12-06
       '>=13.0.0 <13.0.14':
         dependencies:
           postgresql:
@@ -405,11 +405,11 @@ projects:
               - &a8
                 title: Grafana 13.0.13 installation requirements
                 url: https://github.com/grafana/grafana/blob/v13.0.13/docs/sources/setup-grafana/installation/_index.md
-                accessedAt: 2026-12-01
+                accessedAt: 2026-12-06
               - title: PostgreSQL versioning policy and supported releases
                 url: https://www.postgresql.org/support/versioning/
-                accessedAt: 2026-12-01
-            lastVerified: 2026-12-01
+                accessedAt: 2026-12-06
+            lastVerified: 2026-12-06
           sqlite:
             ranges:
               - '3'
@@ -420,7 +420,7 @@ projects:
               - SQLite is not recommended for production environments; the tagged requirements limit its recommended use to local development and small evaluation instances.
             sources:
               - *a8
-            lastVerified: 2026-12-01
+            lastVerified: 2026-12-06
           mysql:
             ranges:
               - '8.4'
@@ -436,13 +436,13 @@ projects:
               - *a8
               - title: MySQL LTS release support policy
                 url: https://dev.mysql.com/doc/refman/8.4/en/mysql-releases.html
-                accessedAt: 2026-12-01
+                accessedAt: 2026-12-06
               - title: MySQL 8.4.0 LTS release notes
                 url: https://dev.mysql.com/doc/relnotes/mysql/8.4/en/news-8-4-0.html
-                accessedAt: 2026-12-01
+                accessedAt: 2026-12-06
               - *mysql_four_part_versioning
               - *mysql_8_4_13_1
-            lastVerified: 2026-12-01
+            lastVerified: 2026-12-06
       '>=12.4.16 <12.5':
         dependencies:
           postgresql:
@@ -457,14 +457,14 @@ projects:
               - &a9
                 title: Grafana 12.4.16 installation requirements
                 url: https://github.com/grafana/grafana/blob/v12.4.16/docs/sources/setup-grafana/installation/_index.md
-                accessedAt: 2026-12-01
+                accessedAt: 2026-12-06
               - title: PostgreSQL versioning policy and supported releases
                 url: https://www.postgresql.org/support/versioning/
-                accessedAt: 2026-12-01
+                accessedAt: 2026-12-06
               - title: Grafana 12.4.16 release
                 url: https://github.com/grafana/grafana/releases/tag/v12.4.16
-                accessedAt: 2026-12-01
-            lastVerified: 2026-12-01
+                accessedAt: 2026-12-06
+            lastVerified: 2026-12-06
           sqlite:
             ranges:
               - '3'
@@ -474,7 +474,7 @@ projects:
               - Grafana uses SQLite 3 by default; high availability requires MySQL or PostgreSQL.
             sources:
               - *a9
-            lastVerified: 2026-12-01
+            lastVerified: 2026-12-06
           mysql:
             ranges:
               - '8.4'
@@ -490,13 +490,13 @@ projects:
               - *a9
               - title: MySQL LTS release support policy
                 url: https://dev.mysql.com/doc/refman/8.4/en/mysql-releases.html
-                accessedAt: 2026-12-01
+                accessedAt: 2026-12-06
               - title: MySQL 8.4.0 LTS release notes
                 url: https://dev.mysql.com/doc/relnotes/mysql/8.4/en/news-8-4-0.html
-                accessedAt: 2026-12-01
+                accessedAt: 2026-12-06
               - *mysql_four_part_versioning
               - *mysql_8_4_13_1
-            lastVerified: 2026-12-01
+            lastVerified: 2026-12-06
       '>=12.4.0 <12.4.16':
         dependencies:
           postgresql:
@@ -511,11 +511,11 @@ projects:
               - &a10
                 title: Grafana 12.4.15 installation requirements
                 url: https://github.com/grafana/grafana/blob/v12.4.15/docs/sources/setup-grafana/installation/_index.md
-                accessedAt: 2026-12-01
+                accessedAt: 2026-12-06
               - title: PostgreSQL versioning policy and supported releases
                 url: https://www.postgresql.org/support/versioning/
-                accessedAt: 2026-12-01
-            lastVerified: 2026-12-01
+                accessedAt: 2026-12-06
+            lastVerified: 2026-12-06
           sqlite:
             ranges:
               - '3'
@@ -525,7 +525,7 @@ projects:
               - Grafana uses SQLite 3 by default; high availability requires MySQL or PostgreSQL.
             sources:
               - *a10
-            lastVerified: 2026-12-01
+            lastVerified: 2026-12-06
           mysql:
             ranges:
               - '8.4'
@@ -541,10 +541,10 @@ projects:
               - *a10
               - title: MySQL LTS release support policy
                 url: https://dev.mysql.com/doc/refman/8.4/en/mysql-releases.html
-                accessedAt: 2026-12-01
+                accessedAt: 2026-12-06
               - title: MySQL 8.4.0 LTS release notes
                 url: https://dev.mysql.com/doc/relnotes/mysql/8.4/en/news-8-4-0.html
-                accessedAt: 2026-12-01
+                accessedAt: 2026-12-06
               - *mysql_four_part_versioning
               - *mysql_8_4_13_1
-            lastVerified: 2026-12-01
+            lastVerified: 2026-12-06

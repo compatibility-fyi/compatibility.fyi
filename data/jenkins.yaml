@@ -1,12 +1,12 @@
 x-jenkins-java-support-source: &jenkins_java_support_source
   title: Jenkins Java Support Policy
   url: https://www.jenkins.io/doc/book/platform-information/support-policy-java/
-  accessedAt: '2026-12-01'
+  accessedAt: '2026-12-06'
 
 x-jenkins-25803-source: &jenkins_25803_source
   title: Jenkins 2.580.3 changelog
   url: https://www.jenkins.io/changelog/2.580.3/
-  accessedAt: '2026-12-01'
+  accessedAt: '2026-12-06'
 
 projects:
   jenkins:
@@ -33,14 +33,14 @@ projects:
             sources:
               - title: Jenkins 2.593 tagged Java test configurations
                 url: https://github.com/jenkinsci/jenkins/blob/jenkins-2.593/Jenkinsfile
-                accessedAt: '2026-12-01'
+                accessedAt: '2026-12-06'
               - title: Jenkins Java Support Policy
                 url: https://www.jenkins.io/doc/book/platform-information/support-policy-java/
-                accessedAt: '2026-12-01'
+                accessedAt: '2026-12-06'
               - title: Jenkins 2.593 changelog
                 url: https://www.jenkins.io/changelog/#v2.593
-                accessedAt: '2026-12-01'
-            lastVerified: '2026-12-01'
+                accessedAt: '2026-12-06'
+            lastVerified: '2026-12-06'
       '2.580.3':
         dependencies:
           java:
@@ -57,7 +57,7 @@ projects:
               - *jenkins_25803_source
               - title: Jenkins 2.580.3 tagged Java test configurations
                 url: https://github.com/jenkinsci/jenkins/blob/jenkins-2.580.3/Jenkinsfile
-                accessedAt: '2026-12-01'
+                accessedAt: '2026-12-06'
               - *jenkins_java_support_source
-            lastVerified: '2026-12-01'
+            lastVerified: '2026-12-06'
             basis: tested

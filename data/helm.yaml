@@ -1,7 +1,7 @@
 x-helm-version-skew-source: &helm_version_skew_source
   title: Helm Version Support Policy
   url: https://helm.sh/docs/topics/version_skew/
-  accessedAt: '2026-12-01'
+  accessedAt: '2026-12-06'
 
 projects:
   helm:
@@ -25,8 +25,8 @@ projects:
               - *helm_version_skew_source
               - title: Helm v4.3.2 release
                 url: https://github.com/helm/helm/releases/tag/v4.3.2
-                accessedAt: 2026-12-01
-            lastVerified: '2026-12-01'
+                accessedAt: 2026-12-06
+            lastVerified: '2026-12-06'
       '3.22':
         dependencies:
           kubernetes:
@@ -40,11 +40,11 @@ projects:
             sources:
               - title: Helm 3 Version Support Policy
                 url: https://helm.sh/docs/v3/topics/version_skew/
-                accessedAt: '2026-12-01'
+                accessedAt: '2026-12-06'
               - title: Helm v3.22.1 release
                 url: https://github.com/helm/helm/releases/tag/v3.22.1
-                accessedAt: '2026-12-01'
+                accessedAt: '2026-12-06'
               - title: Helm 3 End of Life
                 url: https://helm.sh/blog/helm-v3-end-of-life/
-                accessedAt: '2026-12-01'
-            lastVerified: '2026-12-01'
+                accessedAt: '2026-12-06'
+            lastVerified: '2026-12-06'

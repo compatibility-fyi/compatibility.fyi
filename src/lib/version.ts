@@ -22,11 +22,13 @@ export function normalizeVersion(input: string): NormalizedVersion {
   const versionText = parsableVersion.match(exactVersion)?.[0] ?? embeddedVersionText;
   const expandedVersionText = versionText ? expandPartialVersion(versionText) : null;
   const validVersion =
-    semver.valid(parsableVersion, { loose: true }) ??
-    (embeddedVersionText ? semver.valid(embeddedVersionText, { loose: true }) : null) ??
-    (expandedVersionText ? semver.valid(expandedVersionText, { loose: true }) : null);
+    semver.parse(parsableVersion, { loose: true }) ??
+    (embeddedVersionText ? semver.parse(embeddedVersionText, { loose: true }) : null) ??
+    (expandedVersionText ? semver.parse(expandedVersionText, { loose: true }) : null);
   const coerced = validVersion ? null : versionText ? semver.coerce(versionText) : null;
-  const semanticVersion = validVersion ?? coerced?.version ?? null;
+  const semanticVersion = validVersion
+    ? validVersion.version + (validVersion.build.length ? `+${validVersion.build.join('.')}` : '')
+    : (coerced?.version ?? null);
 
   if (semanticVersion) {
     return {
