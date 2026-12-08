@@ -1,48 +1,48 @@
 x-mysql-four-part-versioning-source: &mysql_four_part_versioning
   title: MySQL four-part versioning and compatibility policy
   url: https://dev.mysql.com/doc/refman/8.4/en/mysql-releases.html
-  accessedAt: 2026-12-06
+  accessedAt: 2026-12-08
 x-mysql-8-4-13-1-source: &mysql_8_4_13_1
   title: MySQL 8.4.13.1 security update
   url: https://dev.mysql.com/doc/relnotes/mysql/8.4/en/news-8-4-13-1.html
-  accessedAt: 2026-12-06
+  accessedAt: 2026-12-08
 x-mysql-9-7-4-1-source: &mysql_9_7_4_1
   title: MySQL 9.7.4.1 security update
   url: https://dev.mysql.com/doc/relnotes/mysql/9.7/en/news-9-7-4-1.html
-  accessedAt: 2026-12-06
+  accessedAt: 2026-12-08
 x-mysql-26-10-0-1-source: &mysql_26_10_0_1
   title: MySQL 26.10.0.1 security update
   url: https://dev.mysql.com/doc/relnotes/mysql/26.10/en/news-26-10-0-1.html
-  accessedAt: 2026-12-06
+  accessedAt: 2026-12-08
 x-wikijs-requirements-source: &wikijs_requirements_source
   title: Wiki.js Server Requirements
   url: https://docs.requarks.io/install/requirements
-  accessedAt: '2026-12-06'
+  accessedAt: '2026-12-08'
 
 x-wikijs-25302-database-source: &wikijs_25302_database_source
   title: Wiki.js 2.5.302 Sample Configuration - Supported Database Engines
   url: https://github.com/requarks/wiki/blob/v2.5.302/config.sample.yml
-  accessedAt: '2026-12-06'
+  accessedAt: '2026-12-08'
 
 x-wikijs-25315-database-source: &wikijs_25315_database_source
   title: Wiki.js 2.5.315 Sample Configuration - Supported Database Engines
   url: https://github.com/requarks/wiki/blob/v2.5.315/config.sample.yml
-  accessedAt: '2026-12-06'
+  accessedAt: '2026-12-08'
 
 x-wikijs-3-requirements-source: &wikijs_3_requirements_source
   title: Wiki.js 3 Server Requirements
   url: https://docs.js.wiki/setup/requirements
-  accessedAt: '2026-12-06'
+  accessedAt: '2026-12-08'
 
 x-wikijs-3-release-source: &wikijs_3_release_source
   title: Wiki.js 3.0 Stable Release Announcement
   url: https://js.wiki/blog/2026-wiki-js-3-release/
-  accessedAt: '2026-12-06'
+  accessedAt: '2026-12-08'
 
 x-wikijs-330-database-source: &wikijs_330_database_source
   title: Wiki.js 3.3.0 Sample Configuration - PostgreSQL Requirement
   url: https://github.com/requarks/wiki/blob/3.3.0/config.sample.yml
-  accessedAt: '2026-12-06'
+  accessedAt: '2026-12-08'
 
 projects:
   wikijs:
@@ -54,7 +54,7 @@ projects:
     website: https://js.wiki/
     description: Wiki.js compatibility for the Node.js runtime and supported database engines.
     versions:
-      '3.8 || 3.7 || 3.6 || 3.5 || 3.4 || 3.3 || 3.2 || 3.1 || >=3.0.1 <3.1':
+      '3.9 || 3.8 || 3.7 || 3.6 || 3.5 || 3.4 || 3.3 || 3.2 || 3.1 || >=3.0.1 <3.1':
         dependencies:
           nodejs:
             ranges:
@@ -63,41 +63,44 @@ projects:
             confidence: high
             notes:
               - Wiki.js 3 server requirements support Node.js 26; earlier Node.js versions are explicitly incompatible.
-              - Tagged backend packages for stable releases from 3.0.1 through 3.8.1 require Node.js 26.0 or later; the documented supported release line is used here.
+              - Tagged backend packages for stable releases from 3.0.1 through 3.9.0 require Node.js 26.0 or later; the documented supported release line is used here.
             sources:
               - *wikijs_3_requirements_source
               - *wikijs_3_release_source
               - title: Wiki.js 3.3.0 backend runtime requirement
                 url: https://github.com/requarks/wiki/blob/3.3.0/backend/package.json
-                accessedAt: '2026-12-06'
+                accessedAt: '2026-12-08'
               - title: Wiki.js 3.2.0 backend runtime requirement
                 url: https://github.com/requarks/wiki/blob/3.2.0/backend/package.json
-                accessedAt: '2026-12-06'
+                accessedAt: '2026-12-08'
               - title: Wiki.js 3.1.0 backend runtime requirement
                 url: https://github.com/requarks/wiki/blob/3.1.0/backend/package.json
-                accessedAt: '2026-12-06'
+                accessedAt: '2026-12-08'
               - title: Wiki.js 3.0.1 backend runtime requirement
                 url: https://github.com/requarks/wiki/blob/3.0.1/backend/package.json
-                accessedAt: '2026-12-06'
+                accessedAt: '2026-12-08'
               - title: Wiki.js 3.4.0 backend runtime requirement
                 url: https://github.com/requarks/wiki/blob/3.4.0/backend/package.json
-                accessedAt: 2026-12-06
+                accessedAt: 2026-12-08
               - title: Wiki.js 3.5.0 backend runtime requirement
                 url: https://github.com/requarks/wiki/blob/3.5.0/backend/package.json
-                accessedAt: 2026-12-06
+                accessedAt: 2026-12-08
               - title: Wiki.js 3.6.0 backend runtime requirement
                 url: https://github.com/requarks/wiki/blob/3.6.0/backend/package.json
-                accessedAt: 2026-12-06
+                accessedAt: 2026-12-08
               - title: Wiki.js 3.7.0 backend runtime requirement
                 url: https://github.com/requarks/wiki/blob/3.7.0/backend/package.json
-                accessedAt: 2026-12-06
+                accessedAt: 2026-12-08
               - title: Wiki.js 3.8.0 backend runtime requirement
                 url: https://github.com/requarks/wiki/blob/3.8.0/backend/package.json
-                accessedAt: 2026-12-06
+                accessedAt: 2026-12-08
               - title: Wiki.js 3.8.1 backend runtime requirement
                 url: https://github.com/requarks/wiki/blob/3.8.1/backend/package.json
-                accessedAt: 2026-12-06
-            lastVerified: '2026-12-06'
+                accessedAt: 2026-12-08
+              - title: Wiki.js 3.9.0 Node.js requirements
+                url: https://github.com/requarks/wiki/blob/3.9.0/backend/package.json
+                accessedAt: 2026-12-08
+            lastVerified: '2026-12-08'
           postgresql:
             ranges:
               - '>=17 <19'
@@ -111,32 +114,35 @@ projects:
               - *wikijs_330_database_source
               - title: Wiki.js 3.2.0 sample configuration PostgreSQL requirement
                 url: https://github.com/requarks/wiki/blob/3.2.0/config.sample.yml
-                accessedAt: '2026-12-06'
+                accessedAt: '2026-12-08'
               - title: Wiki.js 3.1.0 sample configuration PostgreSQL requirement
                 url: https://github.com/requarks/wiki/blob/3.1.0/config.sample.yml
-                accessedAt: '2026-12-06'
+                accessedAt: '2026-12-08'
               - title: Wiki.js 3.0.1 sample configuration PostgreSQL requirement
                 url: https://github.com/requarks/wiki/blob/3.0.1/config.sample.yml
-                accessedAt: '2026-12-06'
+                accessedAt: '2026-12-08'
               - title: Wiki.js 3.4.0 sample configuration PostgreSQL requirement
                 url: https://github.com/requarks/wiki/blob/3.4.0/config.sample.yml
-                accessedAt: 2026-12-06
+                accessedAt: 2026-12-08
               - title: Wiki.js 3.5.0 sample configuration PostgreSQL requirement
                 url: https://github.com/requarks/wiki/blob/3.5.0/config.sample.yml
-                accessedAt: 2026-12-06
+                accessedAt: 2026-12-08
               - title: Wiki.js 3.6.0 sample configuration PostgreSQL requirement
                 url: https://github.com/requarks/wiki/blob/3.6.0/config.sample.yml
-                accessedAt: 2026-12-06
+                accessedAt: 2026-12-08
               - title: Wiki.js 3.7.0 sample configuration PostgreSQL requirement
                 url: https://github.com/requarks/wiki/blob/3.7.0/config.sample.yml
-                accessedAt: 2026-12-06
+                accessedAt: 2026-12-08
               - title: Wiki.js 3.8.0 sample configuration PostgreSQL requirement
                 url: https://github.com/requarks/wiki/blob/3.8.0/config.sample.yml
-                accessedAt: 2026-12-06
+                accessedAt: 2026-12-08
               - title: Wiki.js 3.8.1 sample configuration PostgreSQL requirement
                 url: https://github.com/requarks/wiki/blob/3.8.1/config.sample.yml
-                accessedAt: 2026-12-06
-            lastVerified: '2026-12-06'
+                accessedAt: 2026-12-08
+              - title: Wiki.js 3.9.0 database configuration
+                url: https://github.com/requarks/wiki/blob/3.9.0/config.sample.yml
+                accessedAt: 2026-12-08
+            lastVerified: '2026-12-08'
       '2.5.302 - 2.5.315':
         dependencies:
           nodejs:
@@ -149,7 +155,7 @@ projects:
               - Wiki.js server requirements list Node.js 22.0 or later in the 22.x line and Node.js 24.0 or later in the 24.x line, supported since Wiki.js 2.5.302.
             sources:
               - *wikijs_requirements_source
-            lastVerified: '2026-12-06'
+            lastVerified: '2026-12-08'
           postgresql:
             ranges:
               - '>=9.5'
@@ -162,7 +168,7 @@ projects:
               - *wikijs_25302_database_source
               - *wikijs_25315_database_source
               - *wikijs_requirements_source
-            lastVerified: '2026-12-06'
+            lastVerified: '2026-12-08'
           mysql:
             ranges:
               - '>=8.0'
@@ -183,7 +189,7 @@ projects:
               - *mysql_8_4_13_1
               - *mysql_9_7_4_1
               - *mysql_26_10_0_1
-            lastVerified: '2026-12-06'
+            lastVerified: '2026-12-08'
           mariadb:
             ranges:
               - '>=10.2.7'
@@ -194,7 +200,7 @@ projects:
             sources:
               - *wikijs_25302_database_source
               - *wikijs_25315_database_source
-            lastVerified: '2026-12-06'
+            lastVerified: '2026-12-08'
           microsoft-sql-server:
             ranges:
               - '>=2012'
@@ -205,7 +211,7 @@ projects:
             sources:
               - *wikijs_25302_database_source
               - *wikijs_25315_database_source
-            lastVerified: '2026-12-06'
+            lastVerified: '2026-12-08'
           sqlite:
             ranges:
               - '>=3.9'
@@ -218,4 +224,4 @@ projects:
               - *wikijs_25302_database_source
               - *wikijs_25315_database_source
               - *wikijs_requirements_source
-            lastVerified: '2026-12-06'
+            lastVerified: '2026-12-08'

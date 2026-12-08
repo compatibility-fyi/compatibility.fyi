@@ -1,46 +1,46 @@
 x-traefik-3-7-18-gateway-source: &traefik_3_7_18_gateway_source
   title: Traefik Proxy 3.7.18 Kubernetes Gateway API Provider
   url: https://github.com/traefik/traefik/blob/v3.7.18/docs/content/reference/install-configuration/providers/kubernetes/kubernetes-gateway.md
-  accessedAt: '2026-12-06'
+  accessedAt: '2026-12-08'
 
 x-traefik-3-7-17-gateway-source: &traefik_3_7_17_gateway_source
   title: Traefik Proxy 3.7.17 Kubernetes Gateway API Provider
   url: https://github.com/traefik/traefik/blob/v3.7.17/docs/content/reference/install-configuration/providers/kubernetes/kubernetes-gateway.md
-  accessedAt: '2026-12-06'
+  accessedAt: '2026-12-08'
 
 x-traefik-3-7-16-gateway-source: &traefik_3_7_16_gateway_source
   title: Traefik Proxy 3.7.16 Kubernetes Gateway API Provider
   url: https://github.com/traefik/traefik/blob/v3.7.16/docs/content/reference/install-configuration/providers/kubernetes/kubernetes-gateway.md
-  accessedAt: '2026-12-06'
+  accessedAt: '2026-12-08'
 
 x-traefik-3-7-15-gateway-source: &traefik_3_7_15_gateway_source
   title: Traefik Proxy 3.7.15 Kubernetes Gateway API Provider
   url: https://github.com/traefik/traefik/blob/v3.7.15/docs/content/reference/install-configuration/providers/kubernetes/kubernetes-gateway.md
-  accessedAt: '2026-12-06'
+  accessedAt: '2026-12-08'
 
 x-traefik-3-7-14-gateway-source: &traefik_3_7_14_gateway_source
   title: Traefik Proxy 3.7.14 Kubernetes Gateway API Provider
   url: https://github.com/traefik/traefik/blob/v3.7.14/docs/content/reference/install-configuration/providers/kubernetes/kubernetes-gateway.md
-  accessedAt: '2026-12-06'
+  accessedAt: '2026-12-08'
 
 x-traefik-3-7-13-gateway-source: &traefik_3_7_13_gateway_source
   title: Traefik Proxy 3.7.13 Kubernetes Gateway API Provider
   url: https://github.com/traefik/traefik/blob/v3.7.13/docs/content/reference/install-configuration/providers/kubernetes/kubernetes-gateway.md
-  accessedAt: '2026-12-06'
+  accessedAt: '2026-12-08'
 x-traefik-3-7-10-gateway-source: &traefik_3_7_10_gateway_source
   title: Traefik Proxy 3.7.10 Kubernetes Gateway API Provider
   url: https://github.com/traefik/traefik/blob/v3.7.10/docs/content/reference/install-configuration/providers/kubernetes/kubernetes-gateway.md
-  accessedAt: '2026-12-06'
+  accessedAt: '2026-12-08'
 
 x-traefik-3-7-gateway-source: &traefik_3_7_gateway_source
   title: Traefik Proxy 3.7.0 Kubernetes Gateway API Provider
   url: https://github.com/traefik/traefik/blob/v3.7.0/docs/content/reference/install-configuration/providers/kubernetes/kubernetes-gateway.md
-  accessedAt: '2026-12-06'
+  accessedAt: '2026-12-08'
 
 x-traefik-3-7-9-gateway-source: &traefik_3_7_9_gateway_source
   title: Traefik Proxy 3.7.9 Kubernetes Gateway API Provider
   url: https://github.com/traefik/traefik/blob/v3.7.9/docs/content/reference/install-configuration/providers/kubernetes/kubernetes-gateway.md
-  accessedAt: '2026-12-06'
+  accessedAt: '2026-12-08'
 
 projects:
   traefik-proxy:
@@ -52,7 +52,7 @@ projects:
     website: https://traefik.io/traefik
     description: Traefik Proxy compatibility with Kubernetes Gateway API specification releases.
     versions:
-      '3.8.0':
+      '>=3.8.0 <=3.8.1':
         dependencies:
           gateway-api:
             ranges:
@@ -60,13 +60,16 @@ projects:
             relationship: Kubernetes routing API
             confidence: high
             notes:
-              - Traefik Proxy 3.8.0 documents Gateway API Standard version 1.7.0 support.
+              - Traefik Proxy 3.8.0 and 3.8.1 document Gateway API Standard version 1.7.0 support.
             sources:
               - title: Traefik Proxy 3.8.0 Kubernetes Gateway API Provider
                 url: https://github.com/traefik/traefik/blob/v3.8.0/docs/content/reference/install-configuration/providers/kubernetes/kubernetes-gateway.md
-                accessedAt: 2026-12-06
-            lastVerified: '2026-12-06'
-      '>=3.7.15 <=3.7.20':
+                accessedAt: 2026-12-08
+              - title: Traefik Proxy 3.8.1 Kubernetes Gateway API Provider
+                url: https://github.com/traefik/traefik/blob/v3.8.1/docs/content/reference/install-configuration/providers/kubernetes/kubernetes-gateway.md
+                accessedAt: 2026-12-08
+            lastVerified: '2026-12-08'
+      '>=3.7.15 <=3.7.21':
         dependencies:
           gateway-api:
             ranges:
@@ -74,7 +77,7 @@ projects:
             relationship: Kubernetes routing API
             confidence: high
             notes:
-              - Traefik Proxy 3.7.15 through 3.7.20 document Gateway API Standard version 1.6.3 support.
+              - Traefik Proxy 3.7.15 through 3.7.21 document Gateway API Standard version 1.6.3 support.
               - Earlier 3.7 patches document older Gateway API versions and are kept in separate rows.
             sources:
               - *traefik_3_7_15_gateway_source
@@ -83,11 +86,14 @@ projects:
               - *traefik_3_7_18_gateway_source
               - title: Traefik Proxy 3.7.19 Kubernetes Gateway API Provider
                 url: https://github.com/traefik/traefik/blob/v3.7.19/docs/content/reference/install-configuration/providers/kubernetes/kubernetes-gateway.md
-                accessedAt: 2026-12-06
+                accessedAt: 2026-12-08
               - title: Traefik Proxy 3.7.20 Kubernetes Gateway API Provider
                 url: https://github.com/traefik/traefik/blob/v3.7.20/docs/content/reference/install-configuration/providers/kubernetes/kubernetes-gateway.md
-                accessedAt: 2026-12-06
-            lastVerified: '2026-12-06'
+                accessedAt: 2026-12-08
+              - title: Traefik Proxy 3.7.21 Kubernetes Gateway API Provider
+                url: https://github.com/traefik/traefik/blob/v3.7.21/docs/content/reference/install-configuration/providers/kubernetes/kubernetes-gateway.md
+                accessedAt: 2026-12-08
+            lastVerified: '2026-12-08'
       '3.7.14':
         dependencies:
           gateway-api:
@@ -100,7 +106,7 @@ projects:
               - Earlier 3.7 patches document older Gateway API versions and are kept in separate rows.
             sources:
               - *traefik_3_7_14_gateway_source
-            lastVerified: '2026-12-06'
+            lastVerified: '2026-12-08'
       '>=3.7.10 <3.7.14':
         dependencies:
           gateway-api:
@@ -114,7 +120,7 @@ projects:
             sources:
               - *traefik_3_7_10_gateway_source
               - *traefik_3_7_13_gateway_source
-            lastVerified: '2026-12-06'
+            lastVerified: '2026-12-08'
       '>=3.7.0 <3.7.10':
         dependencies:
           gateway-api:
@@ -128,4 +134,4 @@ projects:
             sources:
               - *traefik_3_7_gateway_source
               - *traefik_3_7_9_gateway_source
-            lastVerified: '2026-12-06'
+            lastVerified: '2026-12-08'

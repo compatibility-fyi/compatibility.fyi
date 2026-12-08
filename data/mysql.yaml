@@ -1,40 +1,40 @@
 x-mysql-2610-release-source: &mysql_2610_release_source
   title: MySQL October 2026 GA releases
   url: https://blogs.oracle.com/mysql/mysql-october-2026-ga-releases-now-available
-  accessedAt: '2026-12-06'
+  accessedAt: '2026-12-08'
 x-mysql-lifecycle-source: &mysql_lifecycle_source
   title: MySQL Innovation and LTS support lifecycle
   url: https://dev.mysql.com/doc/refman/8.4/en/mysql-releases.html
-  accessedAt: '2026-12-06'
+  accessedAt: '2026-12-08'
 
 x-mysql-single-release-source: &mysql_single_release_source
   title: MySQL single release model for Shell, Router, and Connectors
   url: https://blogs.oracle.com/mysql/mysql-release-models-lts-innovation-and-single-release
-  accessedAt: 2026-12-06
+  accessedAt: 2026-12-08
 x-mysql-shell-2610-source: &mysql_shell_2610_source
   title: MySQL Shell 26.10 release notes and supported-server policy
   url: https://dev.mysql.com/doc/relnotes/mysql-shell/26.10/en/
-  accessedAt: '2026-12-06'
+  accessedAt: '2026-12-08'
 
 x-mysql-router-2610-source: &mysql_router_2610_source
   title: MySQL Router 26.10 Compatibility
   url: https://dev.mysql.com/doc/mysql-router/26.10/en/mysql-router-general.html
-  accessedAt: '2026-12-06'
+  accessedAt: '2026-12-08'
 
 x-mysql-connector-j-2610-source: &mysql_connector_j_2610_source
   title: MySQL Connector/J 26.10 Compatibility
   url: https://dev.mysql.com/doc/connector-j/en/connector-j-versions.html
-  accessedAt: '2026-12-06'
+  accessedAt: '2026-12-08'
 
 x-mysql-connector-python-2610-source: &mysql_connector_python_2610_source
   title: MySQL Connector/Python 26.10.0 Release Notes
   url: https://dev.mysql.com/doc/relnotes/connector-python/en/news-26-10-0.html
-  accessedAt: '2026-12-06'
+  accessedAt: '2026-12-08'
 
 x-mysql-connector-python-source: &mysql_connector_python_source
   title: MySQL Connector/Python Version Reference
   url: https://dev.mysql.com/doc/connector-python/en/connector-python-versions.html
-  accessedAt: '2026-12-06'
+  accessedAt: '2026-12-08'
 
 projects:
   mysql:
@@ -63,11 +63,11 @@ projects:
               - *mysql_lifecycle_source
               - title: MySQL Server 26.10.0.1 security update
                 url: https://dev.mysql.com/doc/relnotes/mysql/26.10/en/news-26-10-0-1.html
-                accessedAt: 2026-12-06
+                accessedAt: 2026-12-08
               - title: MySQL Shell 26.10.0.1 security update
                 url: https://dev.mysql.com/doc/relnotes/mysql-shell/26.10/en/news-26-10-0-1.html
-                accessedAt: 2026-12-06
-            lastVerified: '2026-12-06'
+                accessedAt: 2026-12-08
+            lastVerified: '2026-12-08'
           mysql-router:
             ranges:
               - '26.10'
@@ -83,12 +83,12 @@ projects:
               - *mysql_single_release_source
               - title: MySQL Server 26.10.0.1 security update
                 url: https://dev.mysql.com/doc/relnotes/mysql/26.10/en/news-26-10-0-1.html
-                accessedAt: 2026-12-06
+                accessedAt: 2026-12-08
               - title: MySQL Router 26.10.0.1 security update
                 url: https://dev.mysql.com/doc/relnotes/mysql-router/26.10/en/news-26-10-0-1.html
-                accessedAt: 2026-12-06
+                accessedAt: 2026-12-08
               - *mysql_lifecycle_source
-            lastVerified: '2026-12-06'
+            lastVerified: '2026-12-08'
           mysql-connector-j:
             ranges:
               - '26.10'
@@ -102,9 +102,9 @@ projects:
               - *mysql_single_release_source
               - title: MySQL Server 26.10.0.1 security update
                 url: https://dev.mysql.com/doc/relnotes/mysql/26.10/en/news-26-10-0-1.html
-                accessedAt: 2026-12-06
+                accessedAt: 2026-12-08
               - *mysql_lifecycle_source
-            lastVerified: '2026-12-06'
+            lastVerified: '2026-12-08'
           mysql-connector-python:
             ranges:
               - '26.10'
@@ -119,9 +119,9 @@ projects:
               - *mysql_single_release_source
               - title: MySQL Server 26.10.0.1 security update
                 url: https://dev.mysql.com/doc/relnotes/mysql/26.10/en/news-26-10-0-1.html
-                accessedAt: 2026-12-06
+                accessedAt: 2026-12-08
               - *mysql_lifecycle_source
-            lastVerified: '2026-12-06'
+            lastVerified: '2026-12-08'
       '9.7': &mysql_9_7_compatibility
         dependencies:
           mysql-shell:
@@ -140,11 +140,11 @@ projects:
               - *mysql_lifecycle_source
               - title: MySQL Server 9.7.4.1 security update
                 url: https://dev.mysql.com/doc/relnotes/mysql/9.7/en/news-9-7-4-1.html
-                accessedAt: 2026-12-06
+                accessedAt: 2026-12-08
               - title: MySQL Shell 26.10.0.1 security update
                 url: https://dev.mysql.com/doc/relnotes/mysql-shell/26.10/en/news-26-10-0-1.html
-                accessedAt: 2026-12-06
-            lastVerified: '2026-12-06'
+                accessedAt: 2026-12-08
+            lastVerified: '2026-12-08'
           mysql-router:
             ranges:
               - '26.10'
@@ -160,12 +160,12 @@ projects:
               - *mysql_single_release_source
               - title: MySQL Server 9.7.4.1 security update
                 url: https://dev.mysql.com/doc/relnotes/mysql/9.7/en/news-9-7-4-1.html
-                accessedAt: 2026-12-06
+                accessedAt: 2026-12-08
               - title: MySQL Router 26.10.0.1 security update
                 url: https://dev.mysql.com/doc/relnotes/mysql-router/26.10/en/news-26-10-0-1.html
-                accessedAt: 2026-12-06
+                accessedAt: 2026-12-08
               - *mysql_lifecycle_source
-            lastVerified: '2026-12-06'
+            lastVerified: '2026-12-08'
           mysql-connector-j:
             ranges:
               - '26.10'
@@ -179,9 +179,9 @@ projects:
               - *mysql_single_release_source
               - title: MySQL Server 9.7.4.1 security update
                 url: https://dev.mysql.com/doc/relnotes/mysql/9.7/en/news-9-7-4-1.html
-                accessedAt: 2026-12-06
+                accessedAt: 2026-12-08
               - *mysql_lifecycle_source
-            lastVerified: '2026-12-06'
+            lastVerified: '2026-12-08'
           mysql-connector-python:
             ranges:
               - '26.10'
@@ -196,9 +196,9 @@ projects:
               - *mysql_single_release_source
               - title: MySQL Server 9.7.4.1 security update
                 url: https://dev.mysql.com/doc/relnotes/mysql/9.7/en/news-9-7-4-1.html
-                accessedAt: 2026-12-06
+                accessedAt: 2026-12-08
               - *mysql_lifecycle_source
-            lastVerified: '2026-12-06'
+            lastVerified: '2026-12-08'
       '8.4': &mysql_8_4_compatibility
         dependencies:
           mysql-shell:
@@ -217,11 +217,11 @@ projects:
               - *mysql_lifecycle_source
               - title: MySQL Server 8.4.13.1 security update
                 url: https://dev.mysql.com/doc/relnotes/mysql/8.4/en/news-8-4-13-1.html
-                accessedAt: 2026-12-06
+                accessedAt: 2026-12-08
               - title: MySQL Shell 26.10.0.1 security update
                 url: https://dev.mysql.com/doc/relnotes/mysql-shell/26.10/en/news-26-10-0-1.html
-                accessedAt: 2026-12-06
-            lastVerified: '2026-12-06'
+                accessedAt: 2026-12-08
+            lastVerified: '2026-12-08'
           mysql-router:
             ranges:
               - '26.10'
@@ -237,12 +237,12 @@ projects:
               - *mysql_single_release_source
               - title: MySQL Server 8.4.13.1 security update
                 url: https://dev.mysql.com/doc/relnotes/mysql/8.4/en/news-8-4-13-1.html
-                accessedAt: 2026-12-06
+                accessedAt: 2026-12-08
               - title: MySQL Router 26.10.0.1 security update
                 url: https://dev.mysql.com/doc/relnotes/mysql-router/26.10/en/news-26-10-0-1.html
-                accessedAt: 2026-12-06
+                accessedAt: 2026-12-08
               - *mysql_lifecycle_source
-            lastVerified: '2026-12-06'
+            lastVerified: '2026-12-08'
           mysql-connector-j:
             ranges:
               - '26.10'
@@ -256,9 +256,9 @@ projects:
               - *mysql_single_release_source
               - title: MySQL Server 8.4.13.1 security update
                 url: https://dev.mysql.com/doc/relnotes/mysql/8.4/en/news-8-4-13-1.html
-                accessedAt: 2026-12-06
+                accessedAt: 2026-12-08
               - *mysql_lifecycle_source
-            lastVerified: '2026-12-06'
+            lastVerified: '2026-12-08'
           mysql-connector-python:
             ranges:
               - '26.10'
@@ -273,9 +273,9 @@ projects:
               - *mysql_single_release_source
               - title: MySQL Server 8.4.13.1 security update
                 url: https://dev.mysql.com/doc/relnotes/mysql/8.4/en/news-8-4-13-1.html
-                accessedAt: 2026-12-06
+                accessedAt: 2026-12-08
               - *mysql_lifecycle_source
-            lastVerified: '2026-12-06'
+            lastVerified: '2026-12-08'
       26.10.0.1: *mysql_26_10_compatibility
       9.7.4.1: *mysql_9_7_compatibility
       8.4.13.1: *mysql_8_4_compatibility

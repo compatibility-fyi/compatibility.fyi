@@ -1,23 +1,23 @@
 x-elastic-stack-compatibility-source: &elastic_2
   title: Elastic Stack Version Compatibility
   url: https://www.elastic.co/docs/deploy-manage/deploy/self-managed/installing-elasticsearch
-  accessedAt: '2026-12-06'
+  accessedAt: '2026-12-08'
 x-elasticsearch-9-5-1-source: &elastic_1
   title: Elasticsearch 9.5.7 Release
   url: https://github.com/elastic/elasticsearch/releases/tag/v9.5.7
-  accessedAt: '2026-12-06'
+  accessedAt: '2026-12-08'
 x-elasticsearch-9-4-4-source: &elastic_6
   title: Elasticsearch 9.4.10 Release
   url: https://github.com/elastic/elasticsearch/releases/tag/v9.4.10
-  accessedAt: '2026-12-06'
+  accessedAt: '2026-12-08'
 x-elasticsearch-9-3-8-source: &elastic_11
   title: Elasticsearch 9.3.8 Release
   url: https://github.com/elastic/elasticsearch/releases/tag/v9.3.8
-  accessedAt: '2026-12-06'
+  accessedAt: '2026-12-08'
 x-elasticsearch-8-19-19-source: &elastic_13
   title: Elasticsearch 8.19.26 Release
   url: https://github.com/elastic/elasticsearch/releases/tag/v8.19.26
-  accessedAt: '2026-12-06'
+  accessedAt: '2026-12-08'
 projects:
   elasticsearch:
     name: Elasticsearch
@@ -28,6 +28,45 @@ projects:
     website: https://www.elastic.co/elasticsearch
     description: Elasticsearch compatibility with other self-managed Elastic Stack components.
     versions:
+      '9.6':
+        dependencies:
+          kibana:
+            ranges:
+              - '9.6'
+            relationship: Elastic Stack component
+            confidence: high
+            notes:
+              - Kibana and Elasticsearch patch-version differences within the same minor release are generally supported; Elastic encourages matching the exact patch version.
+              - Kibana with a newer minor or a different major is not supported. An older Kibana minor is only intended temporarily while upgrading Elasticsearch first.
+            sources:
+              - title: Kibana and Elasticsearch version compatibility
+                url: https://www.elastic.co/docs/deploy-manage/deploy/self-managed/install-kibana
+                accessedAt: 2026-12-08
+              - title: Elasticsearch 9.6.0 Release
+                url: https://github.com/elastic/elasticsearch/releases/tag/v9.6.0
+                accessedAt: 2026-12-08
+            lastVerified: 2026-12-08
+          logstash: &a1
+            ranges:
+              - '8.19'
+            relationship: Elastic Stack component
+            confidence: high
+            notes:
+              - Elastic explicitly supports 8.19.x Elastic Agent, Beats, and Logstash with every Elasticsearch 9.x version to allow flexible upgrade scheduling.
+              - The installation guide also calls for matching versions across a new stack. This entry records the documented 8.19 compatibility range only; other component pairings are not exhaustively represented.
+            sources:
+              - title: Elastic Stack 8.19 components with Elasticsearch 9.x
+                url: https://www.elastic.co/docs/deploy-manage/upgrade/prepare-to-upgrade
+                accessedAt: 2026-12-08
+              - title: Elastic Stack Version Compatibility
+                url: https://www.elastic.co/docs/deploy-manage/deploy/self-managed/installing-elasticsearch
+                accessedAt: 2026-12-08
+              - title: Elasticsearch 9.6.0 Release
+                url: https://github.com/elastic/elasticsearch/releases/tag/v9.6.0
+                accessedAt: 2026-12-08
+            lastVerified: 2026-12-08
+          beats: *a1
+          elastic-agent: *a1
       '9.5':
         dependencies:
           kibana:
@@ -42,9 +81,9 @@ projects:
               - &elastic_5
                 title: Kibana and Elasticsearch version compatibility
                 url: https://www.elastic.co/docs/deploy-manage/deploy/self-managed/install-kibana
-                accessedAt: '2026-12-06'
+                accessedAt: '2026-12-08'
               - *elastic_1
-            lastVerified: '2026-12-06'
+            lastVerified: '2026-12-08'
           logstash: &elastic_3
             ranges: &elastic_7
               - '8.19'
@@ -57,10 +96,10 @@ projects:
               - &elastic_9
                 title: Elastic Stack 8.19 components with Elasticsearch 9.x
                 url: https://www.elastic.co/docs/deploy-manage/upgrade/prepare-to-upgrade
-                accessedAt: '2026-12-06'
+                accessedAt: '2026-12-08'
               - *elastic_2
               - *elastic_1
-            lastVerified: '2026-12-06'
+            lastVerified: '2026-12-08'
           beats: *elastic_3
           elastic-agent: *elastic_3
       '9.4':
@@ -74,7 +113,7 @@ projects:
             sources:
               - *elastic_5
               - *elastic_6
-            lastVerified: '2026-12-06'
+            lastVerified: '2026-12-08'
           logstash: &elastic_10
             ranges: *elastic_7
             relationship: Elastic Stack component
@@ -84,7 +123,7 @@ projects:
               - *elastic_9
               - *elastic_2
               - *elastic_6
-            lastVerified: '2026-12-06'
+            lastVerified: '2026-12-08'
           beats: *elastic_10
           elastic-agent: *elastic_10
       '9.3':
@@ -98,7 +137,7 @@ projects:
             sources:
               - *elastic_5
               - *elastic_11
-            lastVerified: '2026-12-06'
+            lastVerified: '2026-12-08'
           logstash: &elastic_12
             ranges: *elastic_7
             relationship: Elastic Stack component
@@ -108,7 +147,7 @@ projects:
               - *elastic_9
               - *elastic_2
               - *elastic_11
-            lastVerified: '2026-12-06'
+            lastVerified: '2026-12-08'
           beats: *elastic_12
           elastic-agent: *elastic_12
       '8.19':
@@ -121,7 +160,7 @@ projects:
             sources:
               - *elastic_5
               - *elastic_13
-            lastVerified: '2026-12-06'
+            lastVerified: '2026-12-08'
           logstash: &elastic_14
             ranges: []
             sameVersion: true
@@ -132,7 +171,7 @@ projects:
             sources:
               - *elastic_2
               - *elastic_13
-            lastVerified: '2026-12-06'
+            lastVerified: '2026-12-08'
             basis: recommended
           beats: *elastic_14
           elastic-agent: *elastic_14

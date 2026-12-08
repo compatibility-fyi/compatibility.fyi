@@ -1,11 +1,11 @@
 x-mysql-four-part-versioning-source: &mysql_four_part_versioning
   title: MySQL four-part versioning and compatibility policy
   url: https://dev.mysql.com/doc/refman/8.4/en/mysql-releases.html
-  accessedAt: 2026-12-06
+  accessedAt: 2026-12-08
 x-mysql-8-4-13-1-source: &mysql_8_4_13_1
   title: MySQL 8.4.13.1 security update
   url: https://dev.mysql.com/doc/relnotes/mysql/8.4/en/news-8-4-13-1.html
-  accessedAt: 2026-12-06
+  accessedAt: 2026-12-08
 projects:
   keycloak:
     name: Keycloak
@@ -26,8 +26,8 @@ projects:
             sources:
               - title: Keycloak 26.8.2 supported database versions
                 url: https://raw.githubusercontent.com/keycloak/keycloak/26.8.2/docs/guides/server/templates/databases.adoc
-                accessedAt: '2026-12-06'
-            lastVerified: '2026-12-06'
+                accessedAt: '2026-12-08'
+            lastVerified: '2026-12-08'
           amazon-aurora-postgresql:
             ranges:
               - '>=15.0.0 <18.0.0'
@@ -38,8 +38,8 @@ projects:
             sources:
               - title: Keycloak 26.8.2 supported database versions
                 url: https://raw.githubusercontent.com/keycloak/keycloak/26.8.2/docs/guides/server/templates/databases.adoc
-                accessedAt: '2026-12-06'
-            lastVerified: '2026-12-06'
+                accessedAt: '2026-12-08'
+            lastVerified: '2026-12-08'
           enterprisedb-advanced:
             ranges:
               - '>=17.0.0 <19.0.0'
@@ -50,8 +50,8 @@ projects:
             sources:
               - title: Keycloak 26.8.2 supported database versions
                 url: https://raw.githubusercontent.com/keycloak/keycloak/26.8.2/docs/guides/server/templates/databases.adoc
-                accessedAt: '2026-12-06'
-            lastVerified: '2026-12-06'
+                accessedAt: '2026-12-08'
+            lastVerified: '2026-12-08'
           mariadb:
             ranges:
               - '>=10.6.0 <10.7.0'
@@ -65,8 +65,8 @@ projects:
             sources:
               - title: Keycloak 26.8.2 supported database versions
                 url: https://raw.githubusercontent.com/keycloak/keycloak/26.8.2/docs/guides/server/templates/databases.adoc
-                accessedAt: '2026-12-06'
-            lastVerified: '2026-12-06'
+                accessedAt: '2026-12-08'
+            lastVerified: '2026-12-08'
           mssql:
             ranges:
               - '>=2019.0.0 <2020.0.0'
@@ -78,8 +78,8 @@ projects:
             sources:
               - title: Keycloak 26.8.2 supported database versions
                 url: https://raw.githubusercontent.com/keycloak/keycloak/26.8.2/docs/guides/server/templates/databases.adoc
-                accessedAt: '2026-12-06'
-            lastVerified: '2026-12-06'
+                accessedAt: '2026-12-08'
+            lastVerified: '2026-12-08'
           mysql:
             ranges:
               - '>=8.0.0 <8.1.0'
@@ -93,10 +93,10 @@ projects:
             sources:
               - title: Keycloak 26.8.2 supported database versions
                 url: https://raw.githubusercontent.com/keycloak/keycloak/26.8.2/docs/guides/server/templates/databases.adoc
-                accessedAt: '2026-12-06'
+                accessedAt: '2026-12-08'
               - *mysql_four_part_versioning
               - *mysql_8_4_13_1
-            lastVerified: '2026-12-06'
+            lastVerified: '2026-12-08'
           oracle:
             ranges:
               - '>=19.3.0 <20.0.0'
@@ -108,8 +108,8 @@ projects:
             sources:
               - title: Keycloak 26.8.2 supported database versions
                 url: https://raw.githubusercontent.com/keycloak/keycloak/26.8.2/docs/guides/server/templates/databases.adoc
-                accessedAt: '2026-12-06'
-            lastVerified: '2026-12-06'
+                accessedAt: '2026-12-08'
+            lastVerified: '2026-12-08'
       '26.7':
         dependencies:
           postgresql:
@@ -122,11 +122,11 @@ projects:
             sources:
               - title: Keycloak 26.7.0 supported database versions
                 url: https://raw.githubusercontent.com/keycloak/keycloak/26.7.0/docs/guides/server/templates/databases.adoc
-                accessedAt: '2026-12-06'
+                accessedAt: '2026-12-08'
               - title: Keycloak 26.7.5 supported database versions
                 url: https://raw.githubusercontent.com/keycloak/keycloak/26.7.5/docs/guides/server/templates/databases.adoc
-                accessedAt: '2026-12-06'
-            lastVerified: '2026-12-06'
+                accessedAt: '2026-12-08'
+            lastVerified: '2026-12-08'
           amazon-aurora-postgresql:
             ranges:
               - '>=15.0.0 <18.0.0'
@@ -137,11 +137,11 @@ projects:
             sources:
               - title: Keycloak 26.7.0 supported database versions
                 url: https://raw.githubusercontent.com/keycloak/keycloak/26.7.0/docs/guides/server/templates/databases.adoc
-                accessedAt: '2026-12-06'
+                accessedAt: '2026-12-08'
               - title: Keycloak 26.7.5 supported database versions
                 url: https://raw.githubusercontent.com/keycloak/keycloak/26.7.5/docs/guides/server/templates/databases.adoc
-                accessedAt: '2026-12-06'
-            lastVerified: '2026-12-06'
+                accessedAt: '2026-12-08'
+            lastVerified: '2026-12-08'
           enterprisedb-advanced:
             ranges:
               - '>=17.0.0 <19.0.0'
@@ -152,11 +152,11 @@ projects:
             sources:
               - title: Keycloak 26.7.0 supported database versions
                 url: https://raw.githubusercontent.com/keycloak/keycloak/26.7.0/docs/guides/server/templates/databases.adoc
-                accessedAt: '2026-12-06'
+                accessedAt: '2026-12-08'
               - title: Keycloak 26.7.5 supported database versions
                 url: https://raw.githubusercontent.com/keycloak/keycloak/26.7.5/docs/guides/server/templates/databases.adoc
-                accessedAt: '2026-12-06'
-            lastVerified: '2026-12-06'
+                accessedAt: '2026-12-08'
+            lastVerified: '2026-12-08'
           mariadb:
             ranges:
               - '>=10.6.0 <10.7.0'
@@ -170,11 +170,11 @@ projects:
             sources:
               - title: Keycloak 26.7.0 supported database versions
                 url: https://raw.githubusercontent.com/keycloak/keycloak/26.7.0/docs/guides/server/templates/databases.adoc
-                accessedAt: '2026-12-06'
+                accessedAt: '2026-12-08'
               - title: Keycloak 26.7.5 supported database versions
                 url: https://raw.githubusercontent.com/keycloak/keycloak/26.7.5/docs/guides/server/templates/databases.adoc
-                accessedAt: '2026-12-06'
-            lastVerified: '2026-12-06'
+                accessedAt: '2026-12-08'
+            lastVerified: '2026-12-08'
           mssql:
             ranges:
               - '>=2019.0.0 <2020.0.0'
@@ -186,11 +186,11 @@ projects:
             sources:
               - title: Keycloak 26.7.0 supported database versions
                 url: https://raw.githubusercontent.com/keycloak/keycloak/26.7.0/docs/guides/server/templates/databases.adoc
-                accessedAt: '2026-12-06'
+                accessedAt: '2026-12-08'
               - title: Keycloak 26.7.5 supported database versions
                 url: https://raw.githubusercontent.com/keycloak/keycloak/26.7.5/docs/guides/server/templates/databases.adoc
-                accessedAt: '2026-12-06'
-            lastVerified: '2026-12-06'
+                accessedAt: '2026-12-08'
+            lastVerified: '2026-12-08'
           mysql:
             ranges:
               - '>=8.0.0 <8.1.0'
@@ -204,13 +204,13 @@ projects:
             sources:
               - title: Keycloak 26.7.0 supported database versions
                 url: https://raw.githubusercontent.com/keycloak/keycloak/26.7.0/docs/guides/server/templates/databases.adoc
-                accessedAt: '2026-12-06'
+                accessedAt: '2026-12-08'
               - title: Keycloak 26.7.5 supported database versions
                 url: https://raw.githubusercontent.com/keycloak/keycloak/26.7.5/docs/guides/server/templates/databases.adoc
-                accessedAt: '2026-12-06'
+                accessedAt: '2026-12-08'
               - *mysql_four_part_versioning
               - *mysql_8_4_13_1
-            lastVerified: '2026-12-06'
+            lastVerified: '2026-12-08'
           oracle:
             ranges:
               - '>=19.3.0 <20.0.0'
@@ -222,8 +222,8 @@ projects:
             sources:
               - title: Keycloak 26.7.0 supported database versions
                 url: https://raw.githubusercontent.com/keycloak/keycloak/26.7.0/docs/guides/server/templates/databases.adoc
-                accessedAt: '2026-12-06'
+                accessedAt: '2026-12-08'
               - title: Keycloak 26.7.5 supported database versions
                 url: https://raw.githubusercontent.com/keycloak/keycloak/26.7.5/docs/guides/server/templates/databases.adoc
-                accessedAt: '2026-12-06'
-            lastVerified: '2026-12-06'
+                accessedAt: '2026-12-08'
+            lastVerified: '2026-12-08'

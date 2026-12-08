@@ -1,7 +1,7 @@
 x-kyverno-1-20-support-source: &kyverno_1_20_support_source
   title: Kyverno 1.20 Release Support
   url: https://github.com/kyverno/website/blob/241122ad901e9e7ff8f14136d7969677c7915073/src/content/docs/docs/installation/releases.md
-  accessedAt: '2026-12-06'
+  accessedAt: '2026-12-08'
 
 projects:
   kyverno:
@@ -27,5 +27,5 @@ projects:
               - *kyverno_1_20_support_source
               - title: Kyverno 1.20.0 release
                 url: https://github.com/kyverno/kyverno/releases/tag/v1.20.0
-                accessedAt: 2026-12-06
-            lastVerified: '2026-12-06'
+                accessedAt: 2026-12-08
+            lastVerified: '2026-12-08'

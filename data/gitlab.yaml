@@ -1,19 +1,19 @@
 x-gitlab-19-5-requirements-source: &gitlab_195_requirements
   title: GitLab 19.5.9 tagged requirements
   url: https://gitlab.com/gitlab-org/gitlab/-/blob/v19.5.9-ee/doc/install/requirements.md
-  accessedAt: '2026-12-06'
+  accessedAt: '2026-12-08'
 x-gitlab-19-5-pipeline-source: &gitlab_195_pipeline
   title: GitLab 19.5.9 tagged pipeline compatibility tests
   url: https://gitlab.com/gitlab-org/gitlab/-/blob/v19.5.9-ee/doc/development/pipelines/_index.md
-  accessedAt: '2026-12-06'
+  accessedAt: '2026-12-08'
 x-gitlab-19-4-requirements-source: &gitlab_194_requirements
   title: GitLab 19.4.11 tagged requirements
   url: https://gitlab.com/gitlab-org/gitlab/-/blob/v19.4.11-ee/doc/install/requirements.md
-  accessedAt: '2026-12-06'
+  accessedAt: '2026-12-08'
 x-gitlab-19-4-pipeline-source: &gitlab_194_pipeline
   title: GitLab 19.4.11 tagged pipeline compatibility tests
   url: https://gitlab.com/gitlab-org/gitlab/-/blob/v19.4.11-ee/doc/development/pipelines/_index.md
-  accessedAt: '2026-12-06'
+  accessedAt: '2026-12-08'
 projects:
   gitlab:
     name: GitLab
@@ -36,8 +36,8 @@ projects:
             sources:
               - title: GitLab 19.6.2 tagged requirements
                 url: https://gitlab.com/gitlab-org/gitlab/-/blob/v19.6.2-ee/doc/install/requirements.md
-                accessedAt: 2026-12-06
-            lastVerified: 2026-12-06
+                accessedAt: 2026-12-08
+            lastVerified: 2026-12-08
           redis:
             ranges:
               - '>=7 <8'
@@ -48,8 +48,8 @@ projects:
             sources:
               - title: GitLab 19.6.2 tagged requirements
                 url: https://gitlab.com/gitlab-org/gitlab/-/blob/v19.6.2-ee/doc/install/requirements.md
-                accessedAt: 2026-12-06
-            lastVerified: 2026-12-06
+                accessedAt: 2026-12-08
+            lastVerified: 2026-12-08
           valkey:
             ranges:
               - '7.2'
@@ -60,11 +60,11 @@ projects:
             sources:
               - title: GitLab 19.6.2 tagged requirements
                 url: https://gitlab.com/gitlab-org/gitlab/-/blob/v19.6.2-ee/doc/install/requirements.md
-                accessedAt: 2026-12-06
+                accessedAt: 2026-12-08
               - title: GitLab 19.6.2 tagged pipeline compatibility tests
                 url: https://gitlab.com/gitlab-org/gitlab/-/blob/v19.6.2-ee/doc/development/pipelines/_index.md
-                accessedAt: 2026-12-06
-            lastVerified: 2026-12-06
+                accessedAt: 2026-12-08
+            lastVerified: 2026-12-08
           postgresql-helm-deployment:
             ranges:
               - '>=17 <19'
@@ -75,8 +75,8 @@ projects:
             sources:
               - title: GitLab 19.6.2 tagged requirements
                 url: https://gitlab.com/gitlab-org/gitlab/-/blob/v19.6.2-ee/doc/install/requirements.md
-                accessedAt: 2026-12-06
-            lastVerified: 2026-12-06
+                accessedAt: 2026-12-08
+            lastVerified: 2026-12-08
           valkey-helm-deployment:
             ranges:
               - '7.2'
@@ -87,11 +87,11 @@ projects:
             sources:
               - title: GitLab 19.6.2 tagged requirements
                 url: https://gitlab.com/gitlab-org/gitlab/-/blob/v19.6.2-ee/doc/install/requirements.md
-                accessedAt: 2026-12-06
+                accessedAt: 2026-12-08
               - title: GitLab 19.6.2 tagged pipeline compatibility tests
                 url: https://gitlab.com/gitlab-org/gitlab/-/blob/v19.6.2-ee/doc/development/pipelines/_index.md
-                accessedAt: 2026-12-06
-            lastVerified: 2026-12-06
+                accessedAt: 2026-12-08
+            lastVerified: 2026-12-08
       '19.5':
         dependencies:
           postgresql:
@@ -103,7 +103,7 @@ projects:
               - GitLab 19.x requirements list PostgreSQL 17.x as the minimum and PostgreSQL 18.x as the maximum supported version.
             sources:
               - *gitlab_195_requirements
-            lastVerified: '2026-12-06'
+            lastVerified: '2026-12-08'
           redis:
             ranges:
               - '>=7 <8'
@@ -113,7 +113,7 @@ projects:
               - GitLab 19.x requirements recommend Redis 7.2 and require Redis 7.0 or newer.
             sources:
               - *gitlab_195_requirements
-            lastVerified: '2026-12-06'
+            lastVerified: '2026-12-08'
           valkey:
             ranges:
               - '7.2'
@@ -124,7 +124,7 @@ projects:
             sources:
               - *gitlab_195_requirements
               - *gitlab_195_pipeline
-            lastVerified: '2026-12-06'
+            lastVerified: '2026-12-08'
           postgresql-helm-deployment:
             ranges:
               - '>=17 <19'
@@ -135,8 +135,8 @@ projects:
             sources:
               - title: GitLab 19.5.9 tagged requirements
                 url: https://gitlab.com/gitlab-org/gitlab/-/blob/v19.5.9-ee/doc/install/requirements.md
-                accessedAt: '2026-12-06'
-            lastVerified: '2026-12-06'
+                accessedAt: '2026-12-08'
+            lastVerified: '2026-12-08'
           valkey-helm-deployment:
             ranges:
               - '7.2'
@@ -147,11 +147,11 @@ projects:
             sources:
               - title: GitLab 19.5.9 tagged requirements
                 url: https://gitlab.com/gitlab-org/gitlab/-/blob/v19.5.9-ee/doc/install/requirements.md
-                accessedAt: '2026-12-06'
+                accessedAt: '2026-12-08'
               - title: GitLab 19.5.9 tagged pipeline compatibility tests
                 url: https://gitlab.com/gitlab-org/gitlab/-/blob/v19.5.9-ee/doc/development/pipelines/_index.md
-                accessedAt: '2026-12-06'
-            lastVerified: '2026-12-06'
+                accessedAt: '2026-12-08'
+            lastVerified: '2026-12-08'
       '19.4':
         dependencies:
           postgresql:
@@ -163,7 +163,7 @@ projects:
               - GitLab 19.x requirements list PostgreSQL 17.x as both the minimum and maximum supported PostgreSQL version.
             sources:
               - *gitlab_194_requirements
-            lastVerified: '2026-12-06'
+            lastVerified: '2026-12-08'
           redis:
             ranges:
               - '>=7 <8'
@@ -173,7 +173,7 @@ projects:
               - GitLab 19.x requirements recommend Redis 7.2 and require Redis 7.0 or newer.
             sources:
               - *gitlab_194_requirements
-            lastVerified: '2026-12-06'
+            lastVerified: '2026-12-08'
           valkey:
             ranges:
               - '7.2'
@@ -184,7 +184,7 @@ projects:
             sources:
               - *gitlab_194_requirements
               - *gitlab_194_pipeline
-            lastVerified: '2026-12-06'
+            lastVerified: '2026-12-08'
           postgresql-helm-deployment:
             ranges:
               - '>=17 <18'
@@ -195,8 +195,8 @@ projects:
             sources:
               - title: GitLab 19.4.11 tagged requirements
                 url: https://gitlab.com/gitlab-org/gitlab/-/blob/v19.4.11-ee/doc/install/requirements.md
-                accessedAt: '2026-12-06'
-            lastVerified: '2026-12-06'
+                accessedAt: '2026-12-08'
+            lastVerified: '2026-12-08'
           valkey-helm-deployment:
             ranges:
               - '7.2'
@@ -207,8 +207,8 @@ projects:
             sources:
               - title: GitLab 19.4.11 tagged requirements
                 url: https://gitlab.com/gitlab-org/gitlab/-/blob/v19.4.11-ee/doc/install/requirements.md
-                accessedAt: '2026-12-06'
+                accessedAt: '2026-12-08'
               - title: GitLab 19.4.11 tagged pipeline compatibility tests
                 url: https://gitlab.com/gitlab-org/gitlab/-/blob/v19.4.11-ee/doc/development/pipelines/_index.md
-                accessedAt: '2026-12-06'
-            lastVerified: '2026-12-06'
+                accessedAt: '2026-12-08'
+            lastVerified: '2026-12-08'

@@ -1,54 +1,54 @@
 x-postgis-release-source: &postgis_release_source
   title: PostGIS 3.6 Release Notes
   url: https://postgis.net/docs/manual-3.6/en/release_notes.html
-  accessedAt: '2026-12-06'
+  accessedAt: '2026-12-08'
 
 x-postgis-37-release-source: &postgis_37_release_source
   title: PostGIS 3.7.0 release and PostgreSQL requirements
   url: https://postgis.net/2026/10/PostGIS-3.7.0/
-  accessedAt: '2026-12-06'
+  accessedAt: '2026-12-08'
 
 x-postgis-support-source: &postgis_support_source
   title: PostGIS 3.6 Installation Requirements
   url: https://postgis.net/docs/manual-3.6/en/postgis_installation.html
-  accessedAt: '2026-12-06'
+  accessedAt: '2026-12-08'
 
 x-pgvector-080-support-source: &pgvector_080_support_source
   title: pgvector 0.8.0 Installation
   url: https://github.com/pgvector/pgvector/blob/v0.8.0/README.md
-  accessedAt: '2026-12-06'
+  accessedAt: '2026-12-08'
 
 x-pgvector-087-support-source: &pgvector_087_support_source
   title: pgvector 0.8.7 Installation
   url: https://github.com/pgvector/pgvector/blob/v0.8.7/README.md
-  accessedAt: '2026-12-06'
+  accessedAt: '2026-12-08'
 
 x-timescaledb-223-support-source: &timescaledb_223_support_source
   title: TimescaleDB 2.23.0 Release
   url: https://github.com/timescale/timescaledb/releases/tag/2.23.0
-  accessedAt: '2026-12-06'
+  accessedAt: '2026-12-08'
 
 x-pg-cron-160-support-source: &pg_cron_160_support_source
   title: pg_cron 1.6.0 Installation
   url: https://github.com/citusdata/pg_cron/blob/v1.6.0/README.md
-  accessedAt: '2026-12-06'
+  accessedAt: '2026-12-08'
 
 x-pg-cron-168-support-source: &pg_cron_168_support_source
   title: pg_cron 1.6.8 Installation
   url: https://github.com/citusdata/pg_cron/blob/v1.6.8/README.md
-  accessedAt: '2026-12-06'
+  accessedAt: '2026-12-08'
 x-timescaledb-2322-support-source: &timescaledb_2322_support_source
   title: TimescaleDB 2.32.2 PostgreSQL version check
   url: https://github.com/timescale/timescaledb/blob/2.32.2/CMakeLists.txt
-  accessedAt: 2026-12-06
+  accessedAt: 2026-12-08
 x-timescaledb-232-release-source: &timescaledb_232_release_source
   title: TimescaleDB 2.32.0 PostgreSQL patch compatibility limits
   url: https://github.com/timescale/timescaledb/releases/tag/2.32.0
-  accessedAt: 2026-12-06
+  accessedAt: 2026-12-08
 x-timescaledb-2321-release-source: &timescaledb_2321_release_source
   title: TimescaleDB 2.32.1 fixes compatibility with PostgreSQL 18.7, 17.12, and 16.16
   url: https://github.com/timescale/timescaledb/releases/tag/2.32.1
-  accessedAt: 2026-12-06
+  accessedAt: 2026-12-08
 
 projects:
   postgresql:
@@ -72,11 +72,27 @@ projects:
             sources:
               - title: PostGIS 3.7.0 release and PostgreSQL requirements
                 url: https://postgis.net/2026/10/PostGIS-3.7.0/
-                accessedAt: 2026-12-06
+                accessedAt: 2026-12-08
               - title: PostgreSQL 19 general availability announcement
                 url: https://www.postgresql.org/about/news/postgresql-19-released-3449/
-                accessedAt: 2026-12-06
-            lastVerified: 2026-12-06
+                accessedAt: 2026-12-08
+            lastVerified: 2026-12-08
+          pgvector-linux-macos:
+            ranges:
+              - '1.0'
+            relationship: extension on Linux and macOS
+            confidence: high
+            notes:
+              - pgvector 1.0 supports PostgreSQL 15 and newer; its tagged installation instructions explicitly cover PostgreSQL 19 on Linux and macOS. The 1.0.0 release drops PostgreSQL 13 and 14 support.
+              - Windows support is outside this dependency key. Earlier pgvector releases are not inferred to support PostgreSQL 19.
+            sources:
+              - title: pgvector 1.0.0 installation and PostgreSQL 19 examples
+                url: https://github.com/pgvector/pgvector/blob/v1.0.0/README.md
+                accessedAt: 2026-12-08
+              - title: pgvector 1.0.0 release and PostgreSQL support changes
+                url: https://github.com/pgvector/pgvector/blob/v1.0.0/CHANGELOG.md
+                accessedAt: 2026-12-08
+            lastVerified: 2026-12-08
       '>=18.7 <19':
         dependencies:
           postgis:
@@ -91,22 +107,30 @@ projects:
               - *postgis_release_source
               - *postgis_support_source
               - *postgis_37_release_source
-            lastVerified: '2026-12-06'
+            lastVerified: '2026-12-08'
           pgvector-linux-macos:
             ranges:
               - '>=0.8.1 <0.9'
+              - '1.0'
             relationship: extension on Linux and macOS
             confidence: high
             notes:
               - PostgreSQL 18 support was introduced in pgvector 0.8.1; 0.8.0 does not include that support. This dependency key covers Linux and macOS; Windows support is not modeled.
+              - pgvector 1.0 supports PostgreSQL 15 and newer; its tagged installation instructions explicitly cover PostgreSQL 19 on Linux and macOS. The 1.0.0 release drops PostgreSQL 13 and 14 support.
             sources:
               - title: pgvector 0.8.7 changelog - PostgreSQL 18 support added in 0.8.1
                 url: https://github.com/pgvector/pgvector/blob/v0.8.7/CHANGELOG.md
-                accessedAt: 2026-12-06
+                accessedAt: 2026-12-08
               - title: pgvector 0.8.7 installation
                 url: https://github.com/pgvector/pgvector/blob/v0.8.7/README.md
-                accessedAt: 2026-12-06
-            lastVerified: '2026-12-06'
+                accessedAt: 2026-12-08
+              - title: pgvector 1.0.0 installation and PostgreSQL 19 examples
+                url: https://github.com/pgvector/pgvector/blob/v1.0.0/README.md
+                accessedAt: 2026-12-08
+              - title: pgvector 1.0.0 release and PostgreSQL support changes
+                url: https://github.com/pgvector/pgvector/blob/v1.0.0/CHANGELOG.md
+                accessedAt: 2026-12-08
+            lastVerified: '2026-12-08'
           timescaledb:
             ranges:
               - '>=2.32.1 <2.33'
@@ -120,7 +144,7 @@ projects:
               - *timescaledb_2322_support_source
               - *timescaledb_232_release_source
               - *timescaledb_2321_release_source
-            lastVerified: '2026-12-06'
+            lastVerified: '2026-12-08'
           pg-cron:
             ranges:
               - '>=1.6.6 <1.7'
@@ -131,11 +155,11 @@ projects:
             sources:
               - title: pg_cron 1.6.6 release
                 url: https://github.com/citusdata/pg_cron/releases/tag/v1.6.6
-                accessedAt: 2026-12-06
+                accessedAt: 2026-12-08
               - title: pg_cron 1.6.8 installation
                 url: https://github.com/citusdata/pg_cron/blob/v1.6.8/README.md
-                accessedAt: 2026-12-06
-            lastVerified: '2026-12-06'
+                accessedAt: 2026-12-08
+            lastVerified: '2026-12-08'
       '>=18 <18.7':
         dependencies:
           postgis:
@@ -150,22 +174,30 @@ projects:
               - *postgis_release_source
               - *postgis_support_source
               - *postgis_37_release_source
-            lastVerified: '2026-12-06'
+            lastVerified: '2026-12-08'
           pgvector-linux-macos:
             ranges:
               - '>=0.8.1 <0.9'
+              - '1.0'
             relationship: extension on Linux and macOS
             confidence: high
             notes:
               - PostgreSQL 18 support was introduced in pgvector 0.8.1; 0.8.0 does not include that support. This dependency key covers Linux and macOS; Windows support is not modeled.
+              - pgvector 1.0 supports PostgreSQL 15 and newer; its tagged installation instructions explicitly cover PostgreSQL 19 on Linux and macOS. The 1.0.0 release drops PostgreSQL 13 and 14 support.
             sources:
               - title: pgvector 0.8.7 changelog - PostgreSQL 18 support added in 0.8.1
                 url: https://github.com/pgvector/pgvector/blob/v0.8.7/CHANGELOG.md
-                accessedAt: 2026-12-06
+                accessedAt: 2026-12-08
               - title: pgvector 0.8.7 installation
                 url: https://github.com/pgvector/pgvector/blob/v0.8.7/README.md
-                accessedAt: 2026-12-06
-            lastVerified: '2026-12-06'
+                accessedAt: 2026-12-08
+              - title: pgvector 1.0.0 installation and PostgreSQL 19 examples
+                url: https://github.com/pgvector/pgvector/blob/v1.0.0/README.md
+                accessedAt: 2026-12-08
+              - title: pgvector 1.0.0 release and PostgreSQL support changes
+                url: https://github.com/pgvector/pgvector/blob/v1.0.0/CHANGELOG.md
+                accessedAt: 2026-12-08
+            lastVerified: '2026-12-08'
           timescaledb:
             ranges:
               - '>=2.23 <2.33'
@@ -179,7 +211,7 @@ projects:
               - *timescaledb_2322_support_source
               - *timescaledb_232_release_source
               - *timescaledb_2321_release_source
-            lastVerified: '2026-12-06'
+            lastVerified: '2026-12-08'
           pg-cron:
             ranges:
               - '>=1.6.6 <1.7'
@@ -190,11 +222,11 @@ projects:
             sources:
               - title: pg_cron 1.6.6 release
                 url: https://github.com/citusdata/pg_cron/releases/tag/v1.6.6
-                accessedAt: 2026-12-06
+                accessedAt: 2026-12-08
               - title: pg_cron 1.6.8 installation
                 url: https://github.com/citusdata/pg_cron/blob/v1.6.8/README.md
-                accessedAt: 2026-12-06
-            lastVerified: '2026-12-06'
+                accessedAt: 2026-12-08
+            lastVerified: '2026-12-08'
       '>=17.12 <18':
         dependencies:
           postgis:
@@ -209,18 +241,26 @@ projects:
               - *postgis_release_source
               - *postgis_support_source
               - *postgis_37_release_source
-            lastVerified: '2026-12-06'
+            lastVerified: '2026-12-08'
           pgvector-linux-macos:
             ranges:
               - '0.8'
+              - '1.0'
             relationship: extension on Linux and macOS
             confidence: high
             notes:
               - The pgvector 0.8 release line documents support for PostgreSQL 13 and newer on Linux and macOS. Windows support is not covered by this dependency key.
+              - pgvector 1.0 supports PostgreSQL 15 and newer; its tagged installation instructions explicitly cover PostgreSQL 19 on Linux and macOS. The 1.0.0 release drops PostgreSQL 13 and 14 support.
             sources:
               - *pgvector_080_support_source
               - *pgvector_087_support_source
-            lastVerified: '2026-12-06'
+              - title: pgvector 1.0.0 installation and PostgreSQL 19 examples
+                url: https://github.com/pgvector/pgvector/blob/v1.0.0/README.md
+                accessedAt: 2026-12-08
+              - title: pgvector 1.0.0 release and PostgreSQL support changes
+                url: https://github.com/pgvector/pgvector/blob/v1.0.0/CHANGELOG.md
+                accessedAt: 2026-12-08
+            lastVerified: '2026-12-08'
           timescaledb:
             ranges:
               - '>=2.32.1 <2.33'
@@ -234,7 +274,7 @@ projects:
               - *timescaledb_2322_support_source
               - *timescaledb_232_release_source
               - *timescaledb_2321_release_source
-            lastVerified: '2026-12-06'
+            lastVerified: '2026-12-08'
           pg-cron:
             ranges:
               - '>=1.6.3 <1.7'
@@ -245,11 +285,11 @@ projects:
             sources:
               - title: pg_cron 1.6.3 release
                 url: https://github.com/citusdata/pg_cron/releases/tag/v1.6.3
-                accessedAt: 2026-12-06
+                accessedAt: 2026-12-08
               - title: pg_cron 1.6.8 installation
                 url: https://github.com/citusdata/pg_cron/blob/v1.6.8/README.md
-                accessedAt: 2026-12-06
-            lastVerified: '2026-12-06'
+                accessedAt: 2026-12-08
+            lastVerified: '2026-12-08'
       '>=17 <17.12':
         dependencies:
           postgis:
@@ -264,18 +304,26 @@ projects:
               - *postgis_release_source
               - *postgis_support_source
               - *postgis_37_release_source
-            lastVerified: '2026-12-06'
+            lastVerified: '2026-12-08'
           pgvector-linux-macos:
             ranges:
               - '0.8'
+              - '1.0'
             relationship: extension on Linux and macOS
             confidence: high
             notes:
               - The pgvector 0.8 release line documents support for PostgreSQL 13 and newer on Linux and macOS. Windows support is not covered by this dependency key.
+              - pgvector 1.0 supports PostgreSQL 15 and newer; its tagged installation instructions explicitly cover PostgreSQL 19 on Linux and macOS. The 1.0.0 release drops PostgreSQL 13 and 14 support.
             sources:
               - *pgvector_080_support_source
               - *pgvector_087_support_source
-            lastVerified: '2026-12-06'
+              - title: pgvector 1.0.0 installation and PostgreSQL 19 examples
+                url: https://github.com/pgvector/pgvector/blob/v1.0.0/README.md
+                accessedAt: 2026-12-08
+              - title: pgvector 1.0.0 release and PostgreSQL support changes
+                url: https://github.com/pgvector/pgvector/blob/v1.0.0/CHANGELOG.md
+                accessedAt: 2026-12-08
+            lastVerified: '2026-12-08'
           timescaledb:
             ranges:
               - '>=2.23 <2.33'
@@ -289,7 +337,7 @@ projects:
               - *timescaledb_2322_support_source
               - *timescaledb_232_release_source
               - *timescaledb_2321_release_source
-            lastVerified: '2026-12-06'
+            lastVerified: '2026-12-08'
           pg-cron:
             ranges:
               - '>=1.6.3 <1.7'
@@ -300,11 +348,11 @@ projects:
             sources:
               - title: pg_cron 1.6.3 release
                 url: https://github.com/citusdata/pg_cron/releases/tag/v1.6.3
-                accessedAt: 2026-12-06
+                accessedAt: 2026-12-08
               - title: pg_cron 1.6.8 installation
                 url: https://github.com/citusdata/pg_cron/blob/v1.6.8/README.md
-                accessedAt: 2026-12-06
-            lastVerified: '2026-12-06'
+                accessedAt: 2026-12-08
+            lastVerified: '2026-12-08'
       '>=16.16 <17':
         dependencies:
           postgis:
@@ -319,18 +367,26 @@ projects:
               - *postgis_release_source
               - *postgis_support_source
               - *postgis_37_release_source
-            lastVerified: '2026-12-06'
+            lastVerified: '2026-12-08'
           pgvector-linux-macos:
             ranges:
               - '0.8'
+              - '1.0'
             relationship: extension on Linux and macOS
             confidence: high
             notes:
               - The pgvector 0.8 release line documents support for PostgreSQL 13 and newer on Linux and macOS. Windows support is not covered by this dependency key.
+              - pgvector 1.0 supports PostgreSQL 15 and newer; its tagged installation instructions explicitly cover PostgreSQL 19 on Linux and macOS. The 1.0.0 release drops PostgreSQL 13 and 14 support.
             sources:
               - *pgvector_080_support_source
               - *pgvector_087_support_source
-            lastVerified: '2026-12-06'
+              - title: pgvector 1.0.0 installation and PostgreSQL 19 examples
+                url: https://github.com/pgvector/pgvector/blob/v1.0.0/README.md
+                accessedAt: 2026-12-08
+              - title: pgvector 1.0.0 release and PostgreSQL support changes
+                url: https://github.com/pgvector/pgvector/blob/v1.0.0/CHANGELOG.md
+                accessedAt: 2026-12-08
+            lastVerified: '2026-12-08'
           timescaledb:
             ranges:
               - '>=2.32.1 <2.33'
@@ -344,7 +400,7 @@ projects:
               - *timescaledb_2322_support_source
               - *timescaledb_232_release_source
               - *timescaledb_2321_release_source
-            lastVerified: '2026-12-06'
+            lastVerified: '2026-12-08'
           pg-cron:
             ranges:
               - '1.6'
@@ -355,7 +411,7 @@ projects:
             sources:
               - *pg_cron_160_support_source
               - *pg_cron_168_support_source
-            lastVerified: '2026-12-06'
+            lastVerified: '2026-12-08'
       '>=16 <16.16':
         dependencies:
           postgis:
@@ -370,18 +426,26 @@ projects:
               - *postgis_release_source
               - *postgis_support_source
               - *postgis_37_release_source
-            lastVerified: '2026-12-06'
+            lastVerified: '2026-12-08'
           pgvector-linux-macos:
             ranges:
               - '0.8'
+              - '1.0'
             relationship: extension on Linux and macOS
             confidence: high
             notes:
               - The pgvector 0.8 release line documents support for PostgreSQL 13 and newer on Linux and macOS. Windows support is not covered by this dependency key.
+              - pgvector 1.0 supports PostgreSQL 15 and newer; its tagged installation instructions explicitly cover PostgreSQL 19 on Linux and macOS. The 1.0.0 release drops PostgreSQL 13 and 14 support.
             sources:
               - *pgvector_080_support_source
               - *pgvector_087_support_source
-            lastVerified: '2026-12-06'
+              - title: pgvector 1.0.0 installation and PostgreSQL 19 examples
+                url: https://github.com/pgvector/pgvector/blob/v1.0.0/README.md
+                accessedAt: 2026-12-08
+              - title: pgvector 1.0.0 release and PostgreSQL support changes
+                url: https://github.com/pgvector/pgvector/blob/v1.0.0/CHANGELOG.md
+                accessedAt: 2026-12-08
+            lastVerified: '2026-12-08'
           timescaledb:
             ranges:
               - '>=2.23 <2.33'
@@ -395,7 +459,7 @@ projects:
               - *timescaledb_2322_support_source
               - *timescaledb_232_release_source
               - *timescaledb_2321_release_source
-            lastVerified: '2026-12-06'
+            lastVerified: '2026-12-08'
           pg-cron:
             ranges:
               - '1.6'
@@ -406,4 +470,4 @@ projects:
             sources:
               - *pg_cron_160_support_source
               - *pg_cron_168_support_source
-            lastVerified: '2026-12-06'
+            lastVerified: '2026-12-08'
