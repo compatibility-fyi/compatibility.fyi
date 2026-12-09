@@ -27,12 +27,12 @@ import {
   type SeoMetadata,
 } from '../src/lib/seo';
 
-const distClient = resolve('dist/client');
+const assetsDirectory = resolve('.cloudflare/output/v1/workers/default/assets');
 
 const dataset = await loadCompatibilityDataset();
-const template = await readFile(join(distClient, 'index.html'), 'utf8');
+const template = await readFile(join(assetsDirectory, 'index.html'), 'utf8');
 const manifest = JSON.parse(
-  await readFile(join(distClient, '.vite/manifest.json'), 'utf8'),
+  await readFile(join(assetsDirectory, '.vite/manifest.json'), 'utf8'),
 ) as Record<string, { file: string }>;
 const pageScripts: Record<PageScript, string> = {
   catalog: getManifestFile('src/client/catalog.ts'),
@@ -145,7 +145,7 @@ async function validateClientBundles() {
   };
 
   for (const [script, file] of Object.entries(pageScripts) as [PageScript, string][]) {
-    const size = (await stat(join(distClient, file))).size;
+    const size = (await stat(join(assetsDirectory, file))).size;
     if (size > budgets[script]) {
       throw new Error(`${script} client bundle is ${size} bytes; budget is ${budgets[script]}`);
     }
@@ -231,7 +231,7 @@ function renderHead(metadata: SeoMetadata, jsonLd?: unknown): string {
 
 async function writeRoute(path: string, html: string) {
   const filePath =
-    path === '/' ? join(distClient, 'index.html') : join(distClient, path, 'index.html');
+    path === '/' ? join(assetsDirectory, 'index.html') : join(assetsDirectory, path, 'index.html');
   await mkdir(dirname(filePath), { recursive: true });
   await writeFile(filePath, html);
 }
@@ -250,14 +250,14 @@ async function writeSitemap() {
     .join('\n');
 
   await writeFile(
-    join(distClient, 'sitemap.xml'),
+    join(assetsDirectory, 'sitemap.xml'),
     `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`,
   );
 }
 
 async function writeRobots() {
   await writeFile(
-    join(distClient, 'robots.txt'),
+    join(assetsDirectory, 'robots.txt'),
     ['User-agent: *', 'Allow: /', `Sitemap: ${absoluteUrl('/sitemap.xml')}`, ''].join('\n'),
   );
 }
@@ -279,7 +279,7 @@ async function writeLlms() {
     .join('\n');
 
   await writeFile(
-    join(distClient, 'llms.txt'),
+    join(assetsDirectory, 'llms.txt'),
     [
       `# ${siteName}`,
       '',
@@ -311,7 +311,7 @@ async function writeLlms() {
 async function writeNotFound() {
   const metadata = getSeoMetadata('/404', dataset);
   await writeFile(
-    join(distClient, '404.html'),
+    join(assetsDirectory, '404.html'),
     renderDocument(metadata, renderComponent(NotFoundPage, {})),
   );
 }

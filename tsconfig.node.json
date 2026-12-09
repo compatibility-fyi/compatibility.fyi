@@ -11,6 +11,7 @@
     "resolveJsonModule": true,
     "isolatedModules": true,
     "noEmit": true,
+    "allowImportingTsExtensions": true,
     "strict": true,
     "skipLibCheck": true,
     "types": ["node", "@cloudflare/workers-types", "@cloudflare/vitest-plugin/types"]
@@ -22,6 +23,6 @@
     "scripts/**/*.ts",
     "tests/**/*.ts",
     "src/vite-env.d.ts",
-    "worker-configuration.d.ts"
+    ".cloudflare/types"
   ]
 }

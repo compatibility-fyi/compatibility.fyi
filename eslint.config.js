@@ -6,7 +6,7 @@ import tseslint from 'typescript-eslint';
 
 export default tseslint.config(
   {
-    ignores: ['dist', '.wrangler', 'node_modules', 'coverage'],
+    ignores: ['dist', '.wrangler', '.cloudflare', 'node_modules', 'coverage'],
   },
   js.configs.recommended,
   ...tseslint.configs.recommended,

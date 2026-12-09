@@ -7,7 +7,7 @@ export default defineConfig({
   plugins: [
     compatibilityDataPlugin(),
     cloudflareTest({
-      wrangler: { configPath: './wrangler.jsonc' },
+      config: true,
     }),
   ],
   test: {

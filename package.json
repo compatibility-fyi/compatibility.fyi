@@ -14,15 +14,15 @@
   },
   "homepage": "https://compatibility.fyi",
   "scripts": {
-    "dev": "vite",
-    "build": "tsc -b && vite build && tsx scripts/generate-seo.ts",
+    "dev": "cf dev",
+    "build": "npm run typecheck && cf build && tsx scripts/generate-seo.ts",
     "preview": "vite preview",
-    "typecheck": "wrangler types worker-configuration.d.ts --include-runtime=false --check && tsc -b --pretty false",
+    "typecheck": "cf workers types --include-runtime=false && tsc -b --pretty false",
     "test": "vitest run",
     "check:links": "tsx scripts/check-data-links.ts",
     "validate:data": "tsx scripts/validate-data.ts",
     "lint": "npm run validate:data -- data/*.yaml && eslint . && prettier --check .",
-    "deploy": "npm run build && wrangler deploy"
+    "deploy": "npm run build && cf deploy --prebuilt"
   },
   "dependencies": {
     "semver": "^7.8.5"
@@ -31,7 +31,7 @@
     "sharp": "0.35.6"
   },
   "devDependencies": {
-    "@cloudflare/vite-plugin": "^1.43.2",
+    "@cloudflare/vite-plugin": "^2.0.0",
     "@cloudflare/vitest-plugin": "^1.4.2",
     "@cloudflare/workers-types": "^5.20260708.1",
     "@eslint/js": "^10.0.1",
@@ -39,6 +39,7 @@
     "@types/react": "^19.2.17",
     "@types/react-dom": "^19.2.3",
     "@types/semver": "^7.7.1",
+    "cf": "^1.0.0",
     "eslint": "^10.6.0",
     "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-react-refresh": "^0.5.3",
@@ -51,7 +52,6 @@
     "typescript-eslint": "^8.63.0",
     "vite": "^8.1.3",
     "vitest": "^5.0.0",
-    "wrangler": "^4.116.0",
     "yaml": "^2.9.0"
   }
 }
