@@ -1,5 +1,14 @@
 # compatibility.fyi
 
+> [!WARNING]
+> **Maintenance mode — maintainers needed**
+>
+> Compatibility data may be out of date. Without new maintainers, the website and public API
+> will shut down when the compatibility.fyi domain expires.
+>
+> [Volunteer on GitHub](https://github.com/compatibility-fyi/compatibility.fyi/issues/new?title=Volunteer%20to%20maintain%20compatibility.fyi&body=I%20can%20help%20with%20)
+> and tell us whether you can help review the data, run the site and API, or maintain the Renovate gate.
+
 Open, source-backed software compatibility metadata.
 
 compatibility.fyi helps answer whether software versions are known to work together. It collects

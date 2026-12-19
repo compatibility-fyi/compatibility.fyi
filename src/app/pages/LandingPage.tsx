@@ -2,7 +2,7 @@ import React from 'react';
 
 import { listProjects } from '../../lib/catalog';
 import type { CompatibilityDataset, ProjectSummary } from '../../types/compatibility';
-import { Layout } from '../components/Layout';
+import { Layout, volunteerUrl } from '../components/Layout';
 
 export function LandingPage({ dataset }: { dataset: CompatibilityDataset }) {
   const projects = listProjects(dataset);
@@ -144,13 +144,14 @@ export function LandingPage({ dataset }: { dataset: CompatibilityDataset }) {
           </div>
         </article>
         <article>
-          <h2>Maintained By The Community</h2>
+          <h2>Help maintain compatibility.fyi</h2>
           <p>
-            The catalog only works if project maintainers and users contribute compatibility
-            matrices backed by primary sources. Add a YAML file, cite the upstream evidence, and
-            open a pull request so the data can be reviewed and kept current.
+            We need maintainers to review compatibility data against upstream sources, run the
+            website and API, and look after the Renovate gate. Open a GitHub issue to tell us which
+            part you can help with.
           </p>
           <div className="catalog-links" aria-label="Contribution links">
+            <a href={volunteerUrl}>Volunteer on GitHub</a>
             <a href="https://github.com/compatibility-fyi/compatibility.fyi/blob/master/CONTRIBUTING.md">
               Contributing guide
             </a>

@@ -94,6 +94,27 @@ main {
   padding: 0 20px 56px;
 }
 
+.maintenance-notice {
+  background: light-dark(#fffbeb, #332710);
+  border-left: 4px solid #d97706;
+  border-radius: 4px;
+  color: light-dark(#78350f, #fde68a);
+  font-size: 0.95rem;
+  line-height: 1.55;
+  margin-top: 20px;
+  padding: 12px 16px;
+}
+
+.maintenance-notice strong {
+  display: block;
+}
+
+.maintenance-notice a {
+  color: inherit;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
 h1,
 h2 {
   color: #111827;
